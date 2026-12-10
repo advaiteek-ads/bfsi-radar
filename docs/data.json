@@ -1,37 +1,381 @@
 {
- "updated": "09 Dec 2026, 06:49 PM IST",
+ "updated": "10 Dec 2026, 09:15 PM IST",
  "top": [
   {
-   "title": "IRDAI imposes Rs. 1.89 crore penalty on Generali Central Insurance for operating without an appointed actuary",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNHo3Y0hTdlQyTGNPRzFRdmp0U2ZsWGhwN25iT05ISXUtTERRdjNrdkJMc3N2WF9hNncxbGViYXdYSEgyMzZzVzJseEphMVhSVlpodjc5dXFMQ0pKNFVacVI5ZEN2NFRSME94ZVU0RjkwQ0xqa0J2MmVyN3owOExXYWVNd005VVJSVWlYU2toSWZGbjluSjAwdWQtMXNOVXR2WXlpOGZXcHl2bXNhb0pPSHMtRHo4ZzFsVGU5cUdFcGxFeHBuVkx4dTRQWndNSmJib2I4T2w4YUtvUWhZRzlHbWpvRXdmdw?oc=5",
+   "title": "IRDAI Imposes ₹1.89 Crore Penalty on Generali Central Insurance for Operating Without Appointed Actuary",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPck9zOUxCd0s1RGVJZ3BvVm5YaDJNM3RkT3FUSm1IS0ZhYzJxWUFnMkRUY2RHc2VRMDZ2cnRYWkctZ0ZicEQyNmktUV9QZlkzN1p5TGItVFlVQVFzYjdnZUp5RkprWmdYVjAyQ0x6ODhCR2plS0luX0xEMHdRQXBWM3owQU1QWXlsU1Y4VGdkQ05IcXhOYUFjREd6WlNDdDkwWWVUajluLXc?oc=5",
    "sources": [
     "Asia Insurance Post",
     "BusinessLine",
     "Cafemutual",
     "Moneylife"
    ],
-   "source_count": 5,
+   "source_count": 6,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 1,
-   "age_hours": 21,
-   "score": 42.4
+   "age_hours": 7,
+   "score": 61.8
   },
   {
-   "title": "Loan shopping may get easier in 2027 as RBI proposes detailed interest rate disclosures by banks: 4 key points to know",
-   "url": "https://www.livemint.com/money/personal-finance/loan-shopping-may-get-easier-in-2027-as-rbi-proposes-detailed-interest-rate-disclosures-by-banks-4-key-points-to-know-11796781816785.html",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
    "sources": [
-    "Livemint",
-    "Livemint Money"
+    "Legal Wires",
+    "RBI Notifications"
+   ],
+   "source_count": 2,
+   "official": true,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 47.0
+  },
+  {
+   "title": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNXVlMUN1eVhwSkw3RUVtR0tWQm80eFFteHdCUWpEV0ZMdFNjOHd5cGdWTjZ6b00wWkNnNnVrRklVeEQ3ZFo4SV9mNTZZWkJqQ3FzTG5mTWdtLWRfYTlEbUZvUlRrRXloZVlFYXZPTUxIV2pQZUlTR1VRMmVRNVh1c0V0amNEck1KOHZOTkg4MDh3RnZ1MnExMTdhelQxekpyazgxZ2JRQ1JKZzVRQWdNYnpsQUhjY2k1RkZvblR2SkZ4YW12Wktrazd6YVJ3YTR4REhiaW8wNjkyVElh0gHiAUFVX3lxTE1QVWs0N25OdkZ5bzI0MUJTR1V0My04RTItQUl0bDhzbEZPUTIwNjN1MzZTbjJYTGhGcFFURlBubmtfNmJ1cUdiNWxTcUZQZkVPbmIzQzNkSXFiS0pZcy14TFNrNjVrOFZYdmZUanZKVVQ4MWN3dmlWbl9BMW9lY1dkNHZRTl9aN043RHJ3MnNrX0xGQmJhY1c3dlFjSDlwTnhHUUltZG9hTHFVc0dBckZjQmdHM1Itbl9oOGVfZmxmUHRSUTdndElTYk5xclh5bXlVQjdJWTFVcVE2Y1pWejVZTHc?oc=5",
+   "sources": [
+    "ET Markets",
+    "ETCFO.com",
+    "www.indiagazette.com"
+   ],
+   "source_count": 3,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 3,
+   "age_hours": 13,
+   "score": 40.2
+  },
+  {
+   "title": "Indian central bank issues guidelines on financial sector AI adoption",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0xGbWVLeVZ0YTV0S1pEZTRKR0ZGTzJyMzdlMDhJVmhUU2FKSllPMGMwaDhjdklpeDhOdDZXQTJjeWxxdS1TZnl5ZWdwRGo3SzdTdDd4TUNwZE9yNW1hdWZzN2EwcU1zZEJvUzdBS0lnOHZSaHJNYzZ0TnRJenNtMU5NV1plU2loUnh1dUpkY0gzZ1pqSzNSbXJHWldFM2FrbWd4NG1KWE4zTUFKb0Z2bTZ4bw?oc=5",
+   "sources": [
+    "Reuters",
+    "Traders Union"
    ],
    "source_count": 2,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
-   "priority": 1,
+   "priority": 2,
+   "age_hours": 5,
+   "score": 32.7
+  },
+  {
+   "title": "Best Tata Group stock to buy ahead of Tata Sons IPO listing plan submission deadline on December 11 | Experts' views",
+   "url": "https://www.livemint.com/market/stock-market-news/best-tata-group-stock-to-buy-ahead-of-tata-sons-ipo-listing-plan-submission-deadline-on-december-11-experts-views-11796915039559.html",
+   "sources": [
+    "Livemint Markets"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 29.0
+  }
+ ],
+ "industry": {
+  "Banking & Regulation": [
+   {
+    "title": "RBI proposes tighter loan rate disclosure rules: What banks may have to tell borrowers from April 2027",
+    "url": "https://www.livemint.com/money/rbi-proposes-tighter-loan-rate-disclosure-rules-what-banks-may-have-to-tell-borrowers-from-april-2027-11796829859448.html",
+    "sources": [
+     "Livemint",
+     "Livemint Money"
+    ],
+    "source_count": 2,
+    "official": false,
+    "official_only": false,
+    "category": "Banking & Regulation",
+    "priority": 1,
+    "age_hours": 24,
+    "score": 24.7
+   },
+   {
+    "title": "SEBI Extends Merchant Bankers’ SBU Compliance Deadline to June 30, 2027 and Defers Revised HYR",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnRPUm43V2VvZk1yQXZ1TnliLWZqX1NxdU5NLVZxaWQwWkVMay1TRnhreWdHbHV0MUVjRF85aUpUZ2dzcnc5QzZhNzdHM1RGcjR0UzNfWFpWVDEzTUFjSVlXQUZsSmpSU0pTclpUM25jakRQbWF0YWc5c0tudXVfUkFsM0tFLXdxTzBpSXg0TGtieWpvVmRqVVNYU1NJUFY3UjdPS2tzTTMzSE5mTEpHb2FaanU?oc=5",
+    "sources": [
+     "TaxGuru"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Banking & Regulation",
+    "priority": 2,
+    "age_hours": 11,
+    "score": 21.1
+   },
+   {
+    "title": "RBI Proposes Harmonised Interest Rate Disclosure Framework for All Regulated Entities",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObFVGSFZXSFhnVHFfTTdCd2dfR21pVGhCamJDSGlJSXExQ3pvbk91RzdBT1lqeVdZVjNFd3JWYS12OWNYbWRGdzNzN1pXUHpiMDhnOGdqUklJdmgxY0ZaVVFITVlGWGtfZk5lT2tpLUdrc2thYk1oVmN1SEtRTHVtWjhHUFlWaW9yUGgwSk9GOWl4S0t5WkdadzRVT1FwVmdp?oc=5",
+    "sources": [
+     "FF News",
+     "The Economic Times"
+    ],
+    "source_count": 2,
+    "official": false,
+    "official_only": false,
+    "category": "Banking & Regulation",
+    "priority": 1,
+    "age_hours": 36,
+    "score": 19.3
+   }
+  ],
+  "Lending & Credit": [
+   {
+    "title": "Atomberg IPO: Can India's premium fan-maker justify its  ₹7,000-crore valuation?",
+    "url": "https://www.livemint.com/market/ipo/atomberg-ipo-review-valuation-growth-risks-profitability-11796875324651.html",
+    "sources": [
+     "Livemint Markets"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Lending & Credit",
+    "priority": 0,
+    "age_hours": 9,
+    "score": 16.1
+   },
+   {
+    "title": "Fed interest rate decision impact on city gold prices: Chennai, Hyderabad, Coimbatore, Kolkata, Delhi, Mumbai, Bangalore",
+    "url": "https://www.livemint.com/money/fed-interest-rate-decision-impact-on-city-gold-prices-chennai-hyderabad-coimbatore-kolkata-delhi-mumbai-bangalore-10-dec-11796882523648.html",
+    "sources": [
+     "Livemint Money"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Lending & Credit",
+    "priority": 1,
+    "age_hours": 8,
+    "score": 15.4
+   },
+   {
+    "title": "Fed raises rates by 25 bps, signals more hikes: Should gold ETF investors brace for lower returns in 2027? Experts views",
+    "url": "https://www.livemint.com/money/personal-finance/fed-raises-rates-by-25-bps-signals-more-hikes-should-gold-etf-investors-brace-for-lower-returns-in-2027-experts-views-11796891528574.html",
+    "sources": [
+     "Livemint Money"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Lending & Credit",
+    "priority": 0,
+    "age_hours": 6,
+    "score": 14.1
+   }
+  ],
+  "Payments & Fintech": [
+   {
+    "title": "UPI New Rule: PhonePe, Google Pay Face Competition | Jeevan Utsah News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkp6b3JQZFhwUDlRd1d0RnBYcFViMlBVU1hvSUV1RWNXQjl3RTgwODdGOVR0bzhzV2VGb2p5S2dBbUxQRHhrV3hyRlNuOUIzd0JkSFJRekFLODFXbXVRM1d3bmtlQXlZWW14NVNUTC1NZkVhQ051VlB0dUd5R25jVDlsdXQzZ1poWDhab3gtbXA4cjg?oc=5",
+    "sources": [
+     "jeevanutsahnews.in"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Payments & Fintech",
+    "priority": 1,
+    "age_hours": 10,
+    "score": 17.4
+   },
+   {
+    "title": "UPI New Rules 2026: Truth About 0.4% Charge Above ₹2,000",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEJlMXU0TUVXNVJrRGxlSlhfVVlBd3BMck13NldYWkNaR3lFSFpNMVFtSGF5TjcwZ0tZTlpvUEdPNHlhd1hjTFdrc2lJY2RxdUFYYmg5UDhfYnhYLW9LYmlib2tlcG1QUU56UmdjY0NlTGZ6RHFEcEU3M3k3dDRlUVRqS2FieFZ6S29kaGJCUXhUTmhN?oc=5",
+    "sources": [
+     "jeevanutsahnews.in"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Payments & Fintech",
+    "priority": 1,
+    "age_hours": 25,
+    "score": 11.9
+   },
+   {
+    "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms",
+    "sources": [
+     "ET Markets"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Payments & Fintech",
+    "priority": 0,
+    "age_hours": 24,
+    "score": 10.6
+   }
+  ],
+  "Investing & Markets": [
+   {
+    "title": "New NFO: Invesco Mutual Fund launches Invesco India Nifty IT ETF; check offer period, minimum investment, other details",
+    "url": "https://www.livemint.com/money/new-nfo-invesco-mutual-fund-launches-invesco-india-nifty-it-etf-check-offer-period-minimum-investment-other-details-11796894072111.html",
+    "sources": [
+     "Livemint Money"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Investing & Markets",
+    "priority": 0,
+    "age_hours": 6,
+    "score": 19.6
+   },
+   {
+    "title": "Bullion beats equities: Gold, silver ETFs draw  ₹18,355 crore in November as equity MFs lose sheen | What it means",
+    "url": "https://www.livemint.com/money/personal-finance/bullion-beats-equities-gold-silver-etfs-draw-rs-18-355-crore-in-november-as-equity-mfs-lose-sheen-what-it-means-11796908494341.html",
+    "sources": [
+     "Livemint Money"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Investing & Markets",
+    "priority": 0,
+    "age_hours": 1,
+    "score": 15.6
+   },
+   {
+    "title": "More SIPs in mutual funds closed than opened again in Nov; stoppage ratio above 100 pc",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVGlhN0E1Q3hMQ2djVWNSMkFSR0tOTlYwYWNZcTc2cjFIRERxUlpKT1lsc1NSVmxJSVBQNnRsM1ZGb3dhaWx0Q2dJb1JWQ09xNjFXWkdFaWNlVnhJT29TMWhiR1dndnZLLXM1ZDE2NlM4N2k4a0UxcU9hdmJ5NUpuNlBoekRENFQ3MVNpZ0gwWGl6aHRENUdZM2lZc0RLWDZnSklWSkRfd2d4aWhqOWVjbi1kWlhkLUtVOGh2RDFTaHVjaHZnMEpleUtnUE1VMVRoZ0FhYQ?oc=5",
+    "sources": [
+     "Investment Guru"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Investing & Markets",
+    "priority": 0,
+    "age_hours": 4,
+    "score": 14.9
+   }
+  ],
+  "Insurance": [
+   {
+    "title": "Health insurance premium increased? Should you switch insurers or stay with your existing policy? 5 things to consider",
+    "url": "https://www.livemint.com/money/personal-finance/health-insurance-premium-increased-should-you-switch-insurers-or-stay-with-your-existing-policy-5-things-to-consider-11796907110796.html",
+    "sources": [
+     "Livemint Money"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Insurance",
+    "priority": 0,
+    "age_hours": 3,
+    "score": 23.6
+   },
+   {
+    "title": "119 Accounts, 347 Transactions: Delhi Police Bust Rs 14-Crore Cyber Fraud Ring",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2dXSzlJT1RXcG5vWEFMZlZrakxrdXNzZUZPWFZKOC05Q3NSX1lwWERPNjRLUVRTM1l4ZWF1X2xVNUduZEprV0ViVFFwTHBXeFdMVDFjWGpoSGdoaThZQTFNankyMFNybnVvTjZVbFZuUmlKckh1U1kyS1A3SVpKZGNMS0pKenMzNW1saktfQTFNSHFQYmxrWDROMU9NUnhwLWROV3pJcTJFQnNvQ001LTJJbmpFNUHSAb8BQVVfeXFMT3FZb0pDU2Z2ZllXTGxXbjJ3dVdVVk9KOG5VeUJneHpZYkZBTHVqa1FkaUc5MmxFUmZXbkNRYTFadzBnY3JHZWJkaE0tQmt1TmN0M0lKOGFIeXFwTnpONDFwSk9OckY2Wmlmczl6S2QwMC14ckFvSGhXQ2x3M3NULXVoZ0dwb2dHUTRlZjJOY1FyUUh6c2FQVVZmZV84aTE4VjhuUHJjRGV5R2VqZ3k0aFh6V1R2RW5zT2xTT0tDbVk?oc=5",
+    "sources": [
+     "NDTV"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Insurance",
+    "priority": 1,
+    "age_hours": 5,
+    "score": 16.4
+   },
+   {
+    "title": "IRDAI may dilute proposed insurance distribution reforms, industry sources say",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmp6UkVNYUF0ZlJRMFpGQWNoRGVBMHRpZHdyMnZmcFpFdXlfZjdZZmlzNkdMUXY1STE5LXpQZHBfUkhHM0RmTGNtYWRMdGJVZndGS25nWWZqcVNoeHpsUHFrcC1JMnJpcDBfSTJuQTIxRGR3eG1LNUd5Y0g5bWxUM3pVcjNBRlM2cS12Z0IzUFhSQnl2MGFjblhOZ2YxSjRhTU9IYk45SnRPTUw2U040UWlJd1ZpU3VHUWdMSUVMVmZhWnNnOEw1N3pIeGhrMzJjalVQTWlhSdIB3AFBVV95cUxQLWxvRHowc3pqWGFsM0NTT0VvdEtucHlqWnlKX2RGaDA2X2RXcXRYVjdMckt2M0hDejEyOENIOGJVcUgtUzczRWxZaHY5V25zOVF1N0EwNGMwYXJLQjdMdWg5RHBzZVBpbWF3dmFZV1o1Wl9HNGpTcndQWE5QQzJPMVZwU3dPOUUxcENhczNQeHdFTFhDa2p0VkJOeGZEUWhubTFOdVYwZkt5VjZkTTJKLXR2cVJUSEZKdDBIX2xSc2gxcFM4RWN4OGVxV3hqRklweG9jTXZLTGZWb2l1?oc=5",
+    "sources": [
+     "ETCFO.com",
+     "Inc42"
+    ],
+    "source_count": 2,
+    "official": false,
+    "official_only": false,
+    "category": "Insurance",
+    "priority": 0,
+    "age_hours": 20,
+    "score": 16.4
+   }
+  ],
+  "Tax & Compliance": [
+   {
+    "title": "Section 54F Deduction Allowed on Full Payment Before ITR Due Date Despite Delayed Possession: ITAT Bangalore",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXdvWVFDUDZqMFFxTXRwekFZYS1wYkFyOWFXdHZpeEREZUdUM3E1ZXoxRG5VR3QyXzRWX1dOaG40VllYVTJuMEpIbmc1UWd5UUhNN0J2ekg5V2VqNFdRcHhBbDNwbV9jcXlNQjFER2h3UlNnRy0zeHAyNmpnWXNCV3pBTndvRWEyVVpSa2xyS3ZRN2g0VDJVWG5YTzVhZTFjUVZrWXhKSFloa0tPOU05TENLSGxES29TTGJIaFVCb2NhQQ?oc=5",
+    "sources": [
+     "TaxGuru"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Tax & Compliance",
+    "priority": 1,
+    "age_hours": 1,
+    "score": 17.8
+   },
+   {
+    "title": "From Ambani to Poonawalla: The 5 richest Indians and their fortunes",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-ambani-to-poonawalla-the-5-richest-indians-and-their-fortunes/slideshow/136615099.cms",
+    "sources": [
+     "ET Markets"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Tax & Compliance",
+    "priority": 1,
+    "age_hours": 8,
+    "score": 15.4
+   },
+   {
+    "title": "Schedule FA Reporting for US RSUs: Peak Value, SBI Exchange Rates & ITR Deadlines for AY 2026-27",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEVQUXBhRkdVTElXcHhVcFRyaW9rRnAxMUs1WEN3N2FINE1GcHBqVDFnUjB3a0FvcXZEZUNtemxZUE1DUkZCcWw3ZDZpX2NEXzZ5VFAxdzhZMXVUci1ONE9WUU5sOTh2NkhyMWlyMWNEZ3RVVVZYUDZaYTc1UXM5UzNzS212TURRWUlKWDJ4cGZLUEd3ejVnQ18wb3o1NkJEWURGMmo1YW9KQVFWckVz?oc=5",
+    "sources": [
+     "TaxGuru"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Tax & Compliance",
+    "priority": 1,
+    "age_hours": 11,
+    "score": 14.6
+   }
+  ]
+ },
+ "secondary": [
+  {
+   "title": "IDFC First Bank fraud case | Jewellers received Rs 422 crore from shell firms, says ED",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1dnd0ZPUVFzZmtrV0RxamU5SXh1MUNkcVVrMmFycWJsRG45UDZTQ2tuSWlGQXRabS1ZLUhYaE5Jc2pmZmxwbVlsc2tmM1RFNnJONnlkM0FBd2Ffc0lwOTRKQ1NaTnFNVnozMXQwc0RJc0wwMVJRaEdlZkVYRXRCWFJlOENmdlBhODRwenBOUS10Q3BNUThJdlp4Y0FfNFpFQnBQR2s5QWF0QUZmeTJNZHllb296V0xsd05PZERYeC0xX0ozMXY5c3VOczR1Z2vSAdYBQVVfeXFMT08tWlBhVjhJZF90bGUyRTBGOHVSRGI2WHZVN29QT2pKeHp2dWhuS3FURHV1blYyS0JhSkNFbWZkNFBjNmhvcUx0eXBjbEpQX2g1d3R6QlhJekVjY245cEhtVW9KQjZ4cHZZZG45WW9Na2hwd0pQVWNVcWpFWVBZc3hHSy1YZ1d2M3lMdmJoS0k4Q1NwekUyemR5U3NMUkd0TEY4ekZIdUVMX3hvOTVuX3A1S1FWcXg5N1pjRlVtTVNsU29hODhhMWJFOEc2ZW5ydFJEM2w1QQ?oc=5",
+   "sources": [
+    "The Indian Express"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
    "age_hours": 10,
-   "score": 33.3
+   "score": 19.2
+  },
+  {
+   "title": "Taking a loan after April 2027? RBI wants banks to disclose these 5 key details- Will it impact borrowers?",
+   "url": "https://www.livemint.com/money/taking-a-loan-after-april-2027-rbi-wants-banks-to-disclose-these-5-key-details-will-it-impact-borrowers-11796823414427.html",
+   "sources": [
+    "Livemint Money"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 26,
+   "score": 18.9
   },
   {
    "title": "HDFC, ICICI, Canara Bank to cut SMS alerts on small payments from January 2027: How to keep up with all transactions",
@@ -44,335 +388,22 @@
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 2,
-   "score": 28.0
+   "age_hours": 28,
+   "score": 18.3
   },
   {
-   "title": "8th Pay Commission pay hike: How a 3.833 fitment factor compares with MOFSL, Axis Bank and JPMorgan salary estimates now",
-   "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pay-hike-how-a-3-833-fitment-factor-compares-with-mofsl-axis-bank-and-jpmorgan-salary-estimates-now-11796808641935.html",
+   "title": "Intel agencies warn of fraud as AI raises alarm over banking security | The Morning Standard - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTg2WFljcWxFcFp2WUprV2thNWZWVHlNLW9hRWlhTFdnSkpvQjQ3MHRUUnRBcFFGTC1ZUW1mbnJaY09rMGswdkdYV01ZV3UybEY3REEtVDF3WlM3alBOdEY5NXRrZGl2eUlzQk4xeUJINXJicDBwWDFLZk9MLUFhRTBNN0JuS3hxOEVNaDUwR29va2k0YWNUZUttWU94OU9yTVQ1ZGFXSEhOaFNEOFl5dUVIdVRZd0sxTUxvUjV3cG9vZE14djNqdWZtSno?oc=5",
    "sources": [
-    "ET Wealth",
-    "Livemint Money"
-   ],
-   "source_count": 2,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 3,
-   "score": 26.2
-  },
-  {
-   "title": "RBI proposes uniform loan interest rate disclosure norms for banks and other regulated entities",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQV1pUakx0M1RhNWYtb1AwTi12SzRHMUdvcU5reWh5TUhqMWp1cHEyMzdBcEtLQTNHMng4MWpzN3lxODRsRnB4Y29kTUxDZUppcE0wUkxfR1pOUHNIVmpiRHJDLXY0QXBPQlVLajN6RFlsdzhQZU94Vi1fMzFUakx6UEhhQmlVYm9US1hocEZXdW9RQTN3dVJUbjQ2bFdhaldzRF9DT21Ja1BZSFRxQjF6ZHIzQ3Q5YTN5TjRNMmpwTzAwNmFnb181RFBqTWxFT1BqRmhWeDc5X3BBSkswZi1id1RsT2lSci1oSXppQ2c1RlRVczRzbkpIVlExUTdnQ0ZSNHFIcnE5aWxnd9IBgwJBVV95cUxQeFJNVC1YUWItWEVRNGNjSXRXYXF2Ym40M09KNl9VT0RxNWY2WTY4ZVZVbG1VdVNObjBGZXFWTmpvbWxSRlJlZkwxVTFXS20tX2liSV9FRUtmcV9sY3pUejd3ZE95YTRaYVJKdFpZTjUyMjlrVi1lWVd6UEhuWFZVaTk4VTNIejg0ekRZb0FpV201MF9tTFJLUm01b2pUa25UREtrQTZvclk4c0FYSUN5MjF1akQtZkZTSlBNR2N6NFJkYmI5SWN3MGctdXdsUmxKWDdYSEJxOEhzOTgtb2Z2YnhMYUtMSldMYmlreWFQZTlvRXUxM0YyVnh5ZDFOWnl5YUxz?oc=5",
-   "sources": [
-    "ANI News",
-    "The Economic Times"
-   ],
-   "source_count": 2,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 23,
-   "score": 23.1
-  }
- ],
- "industry": {
-  "Banking & Regulation": [
-   {
-    "title": "Banks to Pay 8% Annual Interest for Delaying Court-Ordered Cyber Fraud Refunds",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UcVFLcVdNeTBid2ZkaXpFVFlwNWZkTFJJc1lVTEZuWnY5VWJjYWE4dk43Q29rYXpiVGJxVUZMMTdVU0p1N25wWS03cm9fVlktRFBlVXhHQ1BnR1BUOC13clNPazBOelZPV2p2dA?oc=5",
-    "sources": [
-     "The 420.in"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Banking & Regulation",
-    "priority": 2,
-    "age_hours": 0,
-    "score": 22.9
-   },
-   {
-    "title": "US Fed meeting December 2026: Here's date, time, expectations, where to watch upcoming Kevin Warsh's policy announcement",
-    "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html",
-    "sources": [
-     "Livemint Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Banking & Regulation",
-    "priority": 1,
-    "age_hours": 4,
-    "score": 22.1
-   },
-   {
-    "title": "Investors pile into Adani’s latest retail bond sale on first day",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
-    "sources": [
-     "ET Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Banking & Regulation",
-    "priority": 1,
-    "age_hours": 2,
-    "score": 20.2
-   }
-  ],
-  "Lending & Credit": [
-   {
-    "title": "Motor Insurance New Rules From December 15: From 4 Covers to Premium, Key Changes that Car, Bike Owners Need to Know",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdkV1MUNsLWxMS1g0Z3puX0s4Rm1nWXFuNjk2T2NNRkFBaG8yN0dJUmQ0d3RtbnNnbEQtNm82MWludHhsUWhkMFktQkRHLTkxczBkU2ZUdjhCcFd6ZDBVWGdkVnZ2M3YydVZ3dVF3c1FVTk55YkVLdkV4MXN0Rld5MkV2TnVqRHo2UWJ1cXI5N1dnNnhTUXZWOThpN0paUE5fa1F3QTRTaTY0S2FTUHBTQjVnZG5panplZ3ItSmNvUWtneXRMdWNZVkNuY2ZaNnVqN3pzWEFGZHM2Mk1TQ09pQ1lkUFJoNmlyVUNYVNIB8wFBVV95cUxNcEstbEVoS280TUg2TGZKT21Mc0VfdDBZS29nZTVzZk52TUVmS1ZjbDdhQmJqNWNQd2ZYVVpPZ3RSU0hyR2JPbkNfN1Vyd3VmUDRya3N0OVMzQTNrS0s5cUY0WnZVeXZGQkU0eXhhbXFHTGE3UTF5a3pPV01yR0ZjajRDeklxTUJ2Z3FDejZId3lEU3dCazVnTzdVUm9CTjNmRnIxOGJkSms2OFVxNC1rS3ZaQzBpU0JtTmxYZUs4SXJTOWo0WFM4WTM3TW9ITERrblBvMXpOUGdRb0JoMUtMSFREVXJzb0xyRmFUNmpwdFRKTXM?oc=5",
-    "sources": [
-     "Jagran Josh"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Lending & Credit",
-    "priority": 1,
-    "age_hours": 5,
-    "score": 19.2
-   },
-   {
-    "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
-    "sources": [
-     "ET Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Lending & Credit",
-    "priority": 1,
-    "age_hours": 12,
-    "score": 19.0
-   },
-   {
-    "title": "CBDT to share income-tax data of PPF, Sukanya Samriddhi holders with DEA: Will interest rates or tax benefits change?",
-    "url": "https://www.livemint.com/money/cbdt-to-share-income-tax-data-of-ppf-sukanya-samriddhi-holders-with-dea-will-interest-rates-or-tax-benefits-change-11796817947381.html",
-    "sources": [
-     "Livemint Money"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Lending & Credit",
-    "priority": 0,
-    "age_hours": 1,
-    "score": 15.8
-   }
-  ],
-  "Payments & Fintech": [
-   {
-    "title": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanVtbV82bDVocnlGbC1NY0I1a1NKYS1TWGkzOWZpRU53SlVxemlOZ0VWdGl6bVJUcG5VVEVQU3J3WXRTTUo4LXBvY1lJbE85V1l1TWZ6dk84WllUTnBmZHVRRU52ajUxZlAycWFNNVhlTk1zcjRZRzNVaUZsd0psU0lvNDF5VmpsbmNWZ0VRb0loX01Ed1cza3U2VGEzcTZsRjgxRF9hWkJ6NXFWbWs0UHI0OHNuS1dUMWIzWER6MjlySWpxb3c?oc=5",
-    "sources": [
-     "Reuters"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Payments & Fintech",
-    "priority": 0,
-    "age_hours": 4,
-    "score": 14.7
-   },
-   {
-    "title": "These 17 stocks turned multibaggers in 2026 with gains of up to 516%; do you own any?",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/these-17-stocks-turned-multibaggers-in-2026-with-gains-of-up-to-516-do-you-own-any/slideshow/136583561.cms",
-    "sources": [
-     "ET Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Payments & Fintech",
-    "priority": 0,
-    "age_hours": 6,
-    "score": 14.1
-   },
-   {
-    "title": "UPI: Transforming India's Payment Landscape",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rXzhaUlBNYnhuUC1xcGVySFN1c3Z6NEE2NVpwUG9vcnNZLUxTR24tQmIyYVowazU0VVJQUWFfLXFaN0ZtVWM4YXpKOWJLOEw2dFBYQ0JfYWVQcjMzcWJyVWJpaFN4bDNnVDZueURoSjRiT0lva0E?oc=5",
-    "sources": [
-     "www.pib.gov.in"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Payments & Fintech",
-    "priority": 0,
-    "age_hours": 4,
-    "score": 12.0
-   }
-  ],
-  "Investing & Markets": [
-   {
-    "title": "InCred Holdings IPO review: Should apply or avoid KKR-backed public issue? Price band, size, bid open dates and more",
-    "url": "https://www.livemint.com/market/ipo/incred-holdings-ipo-review-should-apply-or-avoid-kkr-backed-public-issue-price-band-size-bid-open-dates-and-more-11796798214560.html",
-    "sources": [
-     "Livemint Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Investing & Markets",
-    "priority": 1,
-    "age_hours": 7,
-    "score": 18.5
-   },
-   {
-    "title": "SAT orders Sebi to share additional documents with Jane Street",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms",
-    "sources": [
-     "ET Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Investing & Markets",
-    "priority": 1,
-    "age_hours": 7,
-    "score": 15.7
-   },
-   {
-    "title": "Smart investing starts with planning, consistency and discipline!\n\nDiscover how setting clear financial goals, building a diversified portfolio and staying consistent with your investments can help you work towards long-term wealth creation.\n\nWatch SBI Mutual Fund Presents Smart Nivesh only on Zee Business.\n\nSBI MUTUAL FUND\n\nRegistered Name: SBI Mutual Fund, SEBI Registration Number: MF/009/93/3\n\n#SBIMutualFund #SmartNivesh #ZeeBusiness",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNjRvaTB6YzNHbDJaUXpvMU9CcjZqQmlLVUZ2dHVPck9IUWdpU0xtaVo4SktSajZOcnd6UFR1VmVYb2NWX05XMWpLNUdVMldfMkotOVowV3JZM0NjYzVZaFU3Vm1nSVBxNzBZWHFJdlBaN2FScWQ2OHdfcm9LQ05YeWlvb2Y2dDFDb0ZMRzhFWVFWYTZVd09ZbVE5djFLY191T2QyZE5QZlBXd1BYR0JPM2pObTc3bnA0bkwwWGFJaWZia3hPRVRHZzlUS1Y4NUtyODNNZnFNSUVCOUgtclNEV1l3?oc=5",
-    "sources": [
-     "Facebook"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Investing & Markets",
-    "priority": 0,
-    "age_hours": 3,
-    "score": 15.0
-   }
-  ],
-  "Insurance": [
-   {
-    "title": "IRDAI may review insurers' investment rules, consider gold ETFs and commodity derivatives to boost returns",
-    "url": "https://www.livemint.com/money/personal-finance/irdai-may-review-insurers-investment-rules-consider-gold-etfs-and-commodity-derivatives-to-boost-returns-11796740478340.html",
-    "sources": [
-     "Livemint",
-     "Livemint Money"
-    ],
-    "source_count": 2,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 23,
-    "score": 21.8
-   },
-   {
-    "title": "Rupee ends flat, forward premiums slip with focus turning to Fed decision",
-    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms",
-    "sources": [
-     "ET Markets"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 3,
-    "score": 18.0
-   },
-   {
-    "title": "Global health cover: is it worth the higher premium?",
-    "url": "https://www.livemint.com/money/personal-finance/global-health-cover-is-it-worth-the-higher-premium-11796272678072.html",
-    "sources": [
-     "Livemint Money"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 10,
-    "score": 15.8
-   }
-  ],
-  "Tax & Compliance": [
-   {
-    "title": "Income tax cuts, GST 2.0, 8th Pay Commission: Kotak Mutual Fund lists 6 sectors set for  ₹10 lakh crore consumption boost",
-    "url": "https://www.livemint.com/money/personal-finance/income-tax-cuts-gst-2-0-8th-pay-commission-kotak-mutual-fund-lists-6-sectors-set-for-10-lakh-crore-consumption-boost-11796791894010.html",
-    "sources": [
-     "Livemint Money"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Tax & Compliance",
-    "priority": 0,
-    "age_hours": 6,
-    "score": 19.5
-   },
-   {
-    "title": "Income Tax Department Track Cash Transactions 2026: Rules Every Taxpayer Should Know",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlNQS3daSkQ5NUtiUDZ6YmtwYjlOWXI3V3JDRkJUQVFPODE1RVY0N2VkUlVqQjZJaVRqQjhzWG5od0tKbUNhM0R2UTk5aTNSdE1oWmtwXzhZeUpxaVZrR1pjQjdIYjNhWkxiTFE4bGNQampCalZTS1FLSjI3THZDZ2FwbDRNRm1XV0NXQVAyVDNBSDRobXNtcUE4Q3VCMmVxcl91c0xDbUJpc3FXYnUxWHBlZ0ZoNDF2bWV4MkJUN2drRm4ybTIwZmpR?oc=5",
-    "sources": [
-     "CAclubindia"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Tax & Compliance",
-    "priority": 0,
-    "age_hours": 8,
-    "score": 11.2
-   },
-   {
-    "title": "Income Tax Year-End Review 2026: Major Tax Reforms, Reliefs, Compliance Changes and Key Deadlines",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd3R4RXJXUGVlbGtva0pNZzNEdXRTbFRLdnRFR1VnYWRzeXIybUR0cjJfZXVmRFlhSEk0bG1GLWc5X3JzTVotczNGWTZXTldRcmFVZW44OFB1THlDMUlEdEZkUU5ZTF9XaEhyemlwZWRIZkV4MVNKSmhDSjVMSTNKRTZjOGdxajhyd2h6VWN6bV91Vmg0S0dfaWNCbFExWTJoUlRVRVVaTm81R1kzdGVYNTFPMEppMFIxT2ZEaThrdkRiSktFc2NaVUFGNHl0ek5lVlVNYlRSVWk?oc=5",
-    "sources": [
-     "CAclubindia"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Tax & Compliance",
-    "priority": 1,
-    "age_hours": 34,
-    "score": 10.6
-   }
-  ]
- },
- "secondary": [
-  {
-   "title": "RBI is right to cut SMS alert fatigue, but banks must guard against small-value fraud",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMnllMTNMbzFZVFREX21hejFLNm9HS0p6RHBRWnJOVndpRHNLS0RfLU5aT3V0WGNLZjM4Ulk5dEZBcDJvTUg1Z3ZXM0g4Z29oTXh5bFFVNEQzOU1felhkLVVXMVpRWUVScWZDZjVrTElOc0paMFV2TTZQcUZoenE2azVmV0tuU2wtQXh5M0xrTEVZNFpHZVJRRFFuMNIBmwFBVV95cUxOMnllMTNMbzFZVFREX21hejFLNm9HS0p6RHBRWnJOVndpRHNLS0RfLU5aT3V0WGNLZjM4Ulk5dEZBcDJvTUg1Z3ZXM0g4Z29oTXh5bFFVNEQzOU1felhkLVVXMVpRWUVScWZDZjVrTElOc0paMFV2TTZQcUZoenE2azVmV0tuU2wtQXh5M0xrTEVZNFpHZVJRRFFuMA?oc=5",
-   "sources": [
-    "ThePrint"
+    "Magzter"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 25,
-   "score": 17.1
-  },
-  {
-   "title": "The New Fraud Frontier: Securing Banking Against AI-Powered Social Engineering",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0h0NmZfVDRlU0c1aEJwc1dBZHZmWEwzWHhHLUZYVGNDLTNVU1BFeGY4cThKN0Iwd1NEOFhsYTZJX0IwdFBvRzBqVTZhWm5RQksyaDZ3ckN1eTljN2YybUZhM3BMRzNCeUpXTTJXa0hQa0NiUnFVY3RJOTFOZnVnbjNvbzBRdHFibVR0WHVyZDFpRUhhSHpHQ2VxWHdiMGI3NGlrZGlXak0zdTBxa25hWUUzNE5NZjdDNlBn?oc=5",
-   "sources": [
-    "Nasscom"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 25,
-   "score": 15.2
+   "age_hours": 50,
+   "score": 11.2
   },
   {
    "title": "ED Seizes ₹95 Lakh in Cash During Searches in ₹180 Crore Bank Fraud Case",
@@ -385,54 +416,12 @@
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 25,
-   "score": 15.1
+   "age_hours": 52,
+   "score": 11.1
   },
   {
-   "title": "Centre warns banks of AI-driven fraud",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzUno4a3BLcE9KcG5jT1ZBV09QTkhrM1RlUTlnMlZIU1ZaT1BOQS1mdllGb2txdVpkSmRwWGViaDB6VGZIVDZFQmZianMzNFlhZE5hR2E2V2V2MXAtbHk2cUxvUGhwanhBU3RMTW91ZUlzVzI1N3lB0gGEAUFVX3lxTE9DazdKVEYwR3pnaUdsWDlFSDNhVWNCSDNwdC1VUDRDWG5ob3c3cTg2clFSWHVBQ29jcFBBQk1xS2VBU01zVXVGSGFYTEs1YXl0YXRRN0xiNUUxNGM4QXVtQ0pYdkFObkoxMDVrVFgwdlpmdHlHM05nZzd0S2lBMWJjSkYyMg?oc=5",
-   "sources": [
-    "The Pioneer"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 41,
-   "score": 12.4
-  },
-  {
-   "title": "No SMS alert for small debits: Banks roll back a vital fraud safeguard",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZE1hT3M1OUJsTEpQNU5CQ04tVmU2NkhJUnBJcERRc3h1Y1pra2lNaHJjZmxVZWJuLTNpS0lsMWZ0ZnhrMEljVFlVckREcjBjYlFiUVh2Zy0zQmlTeFctdVhndnltampoOFQ4dXJBQU9xSExaSHg3bTJJMGo2eVZZdG5yMXpkTi16bGhDSmc0bkJBMExlZGtHckZrTy1wMDZORWs4aUdlcjRBZUlPTDRwQXl5Y2d2VVJCTDJZY9IBwwFBVV95cUxPeVRCVmpGZTRHdXM2d1VaaG5wNUU5bERER1EwUnpFNERzQnY5THpWb0tGeVFWTUhlRUItOGc0a1B6QWNsQ0duZWpFcFVTRmlwcEVxc2JkUlBaaWNzNWpyN1dNbEhFMEgxeDRUN0hKQnA5TEpxWm5zYWctdnVwMnF4Q0FCQl93aWVKd0FKb1c3MUtNVXNBeVVIeTNXZzNORDJUNFdNbFlhM3loT090eWZpVUJxNUIyOGxlV1hxTmdlcFN6dzQ?oc=5",
-   "sources": [
-    "The Indian Express"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 49,
-   "score": 11.4
-  },
-  {
-   "title": "AI agents raise alarm over country’s banking security, agencies warn of mass fraud",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDRCTDdBNVY5X2MybzB4bEVUcUNDVXUyMTJDeEM4T1pVN2hidWI2bE5uMk5HcjE3Qzc5czRRdWlONEo3RWxZY1RacXFjNG9fTnlrazNJUG1DQ2U0NU9PeDA3UFRORHdSeTRZSUNNcmI2bDE1aEp0MU9tckFmb1V0V0ViVG83OVdOYWp3dG15Y0hJRXJLc3lwNmd6bFp0MjlMdDN6TEZnZDJ1NkswLS1mRVVaSXlvWUFPa2NNN2FqLWJyVDhHWENZVlBJRdIB2AFBVV95cUxOUldzdk1mLTJpY1NKWFE1dUd0eUFtTzBodm5tUjFhU0JveG5ZVjZCcDNNVWlJNGFDZ1Y3S252am8tUU1aUHpaWDJKVzU1T0haeWw2S1JKSjkyNWdVT1ppb1ItYlpxWXFpTEdmU3hISmpTZmlTR28wVVdaOExUbHktbklOYlZWQWtib1IyU3NvZmhFN2ZmR083akZsUFRhbzdTYlZtSVRsd1pYN3Z1a1c0RllzazV2UEl0OC1Cakx0VTZQS1FTQjB1S3BuMDg4RWphbExmS1AzVUk?oc=5",
-   "sources": [
-    "The New Indian Express"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 49,
-   "score": 11.4
-  },
-  {
-   "title": "Junk bond investors call it a year after suffering bruising losses",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/junk-bond-investors-call-it-a-year-after-suffering-bruising-losses/articleshow/136577788.cms",
+   "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+   "url": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
    "sources": [
     "ET Markets"
    ],
@@ -441,42 +430,56 @@
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 1,
-   "age_hours": 11,
-   "score": 19.6
+   "age_hours": 5,
+   "score": 18.9
   },
   {
-   "title": "RBI wants banks to publish loan interest rates in a common format",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjNnTktMZVpyWGhCczBKN3puVXVFMXBYdWd2cXh6ajg2V0tTNG5obi03NU1RS080a0p4M3l1ZVM3S1lpc2xtRzBPdVo2TEdKa1Rhdko3VmVQY3VBclF2d1RRLWpJMVpPT0RMdHhGZ1cyTFdnVFRkTU1tckRvei1JUHp2LUhPUFNycmhjc2ROc3NmanQxeEE2NG1xWW5QOFZ0SzR0MHlmb1o?oc=5",
+   "title": "Paisabazaar Partners with Central Bank of India, to Offer Home Loans at 7.75% p.a.",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeUZQcm83X3NSanJvZGtEYTB2UkxNaHlkOGJ5dEt6YjFsdjZ0cUFOVjNJYWNkS2poM2tOUlFCSHZ1Q2JPTWVLQ2QxMWZuNTBGckFRUzc3VlN3NWdyQVVSZVBXbENUeGxQVXduX2J3ejZTSktpbXl2cVBESVRmVXo2MmxiT3FnNk1yVmwyOV9fZml0Z0dIWHFtZWJKRnU0dU9yWU1Qc21oZlFWdlQzZFFvR2I0cGhLRUdnazgxM0VJdFg0bzRacnZSaUF0MjZaMW9rYlhQc2xxV3JoNVRTdU52N3VILUhZWDBMVGFzU0R1Q3huUdIB9wFBVV95cUxOdU52S0lBWVJPSzJHNHV6QU4xRzJyQ2RtQlVVUkJ6b25qQ2RiakctRjFJRkgzS2JmV2VmUDlPOUIwcEd5Wl9YaUVOakt3NXZ5VE1vZksyU0QyN25kWUNOMGI3ZjNLQmFVY0NXcFdPcUtPd1k4MGQ1eWFzUXE5RkU3d1JfQ2hjRC16ZzZacFItRUprTXpxWFlKM211SjJDcVpoS3pzX0QzS1lvZElWNm00dllvdkZtQTNna0Q4d0tIWDJCZlE2T3pUV2kxZUZKOS04a2tQOUJBZWUxWkZycXlmTkpoYktOcXdQMlQ0cDRZVkc3Ty15MkN3?oc=5",
    "sources": [
-    "Industry Odisha"
+    "Business Standard"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 1,
-   "age_hours": 13,
+   "age_hours": 6,
    "score": 18.8
   },
   {
-   "title": "India bonds bolted in place as Fed decision looms",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
+   "title": "India IPO market set for third straight record year, bankers see stronger 2027",
+   "url": "https://www.livemint.com/market/ipo/india-ipo-market-record-fundraising-outlook-11796880400622.html",
    "sources": [
-    "ET Markets"
+    "Livemint Markets"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 1,
-   "age_hours": 8,
-   "score": 18.1
+   "age_hours": 7,
+   "score": 18.4
   },
   {
-   "title": "'Not later than 48 hours': Supreme Court directs banks to refund frozen funds, imposes 8%...",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOelRVTzZCNm9NenJjeDVJRnlNWE5TMHRvRFVsMVlCUUoxOVVyNUp0UlQwUDB2UHVyYU41V05adXVUeGFHYVdqbU1RcTJuMHRQUzVSdm1IWW00aHhtM2YwTTZPd3l2TDU1VEhGeldYbEc4TjN3b1ItNXgtT2ZXOGNlTzFqa3lBT19sbGVWZGp6MXY5ZzVTdTRsMXhCZlBEVkdsZ3lDUzVRZm50NE42WXcwS1ZyM2EwYm9qZFV1d0Y1Ul9HZDVLdW9WMGYtd1Y0bGhKUmJTb0FCdXJSbFl5dllCdk9HZ056MFFjV0V3OTR1bWpkRlM50gH0AUFVX3lxTE56VFVPNkI2b016cmN4NUlGeU1YTlMwdG9EVWwxWUJRSjE5VXI1SnRSVDBQMHZQdXJhTjVXTlp1dVR4YUdhV2ptTVFxMm4wdFBTNVJ2bUhZbTRoeG0zZjBNNk93eXZMNTVUSEZ6V1hsRzhOM3dvUi01eC1PZlc4Y2VPMWpreUFPX2xsZVZkanoxdjlnNVN1NGwxeEJmUERWR2xneUNTNVFmbnQ0TjZZdzBLVnIzYTBib2pkVXV3RjVSX0dkNUt1b1YwZi13VjRsaEpSYlNvQUJ1clJsWXl2WUJ2T0dnTnowUWNXRXc5NHVtamRGUzk?oc=5",
+   "title": "Income tax: Taxpayer wins Delhi HC case against I-T notice over undisclosed foreign bank account. Here's how",
+   "url": "https://www.livemint.com/money/incometax-taxpayer-won-petition-in-delhi-hc-against-i-t-dept-notice-for-undisclosed-foreign-bank-account-heres-how-11796883744371.html",
    "sources": [
-    "Moneycontrol.com"
+    "Livemint Money"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 1,
+   "age_hours": 7,
+   "score": 18.2
+  },
+  {
+   "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+   "url": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms",
+   "sources": [
+    "ET Markets"
    ],
    "source_count": 1,
    "official": false,
@@ -489,24 +492,10 @@
  ],
  "official": [
   {
-   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+   "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
    "sources": [
-    "RBI Notifications"
-   ],
-   "source_count": 1,
-   "official": true,
-   "official_only": true,
-   "category": "Banking & Regulation",
-   "priority": 3,
-   "age_hours": 0,
-   "score": 39.0
-  },
-  {
-   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-   "sources": [
-    "RBI Notifications"
+    "RBI Press Releases"
    ],
    "source_count": 1,
    "official": true,
@@ -531,22 +520,23 @@
    "score": 37.0
   },
   {
-   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
    "sources": [
-    "RBI Notifications"
+    "RBI Notifications",
+    "RBI Press Releases"
    ],
-   "source_count": 1,
+   "source_count": 2,
    "official": true,
    "official_only": true,
    "category": "Banking & Regulation",
-   "priority": 3,
+   "priority": 1,
    "age_hours": 0,
    "score": 36.0
   },
   {
-   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
    "sources": [
     "RBI Notifications"
    ],
@@ -573,22 +563,22 @@
    "score": 33.0
   },
   {
-   "title": "SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
+   "title": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
    "sources": [
-    "SEBI"
+    "RBI Press Releases"
    ],
    "source_count": 1,
    "official": true,
    "official_only": true,
-   "category": "Investing & Markets",
-   "priority": 1,
+   "category": "Banking & Regulation",
+   "priority": 2,
    "age_hours": 0,
-   "score": 32.0
+   "score": 31.0
   },
   {
-   "title": "Standing Liquidity Facility for Primary Dealers",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
    "sources": [
     "RBI Notifications"
    ],
@@ -596,9 +586,23 @@
    "official": true,
    "official_only": true,
    "category": "Banking & Regulation",
-   "priority": 0,
+   "priority": 2,
    "age_hours": 0,
-   "score": 27.0
+   "score": 31.0
+  },
+  {
+   "title": "Final Directions on Concentration Norms of RCBs",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "source_count": 1,
+   "official": true,
+   "official_only": true,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 28.0
   }
  ],
  "feed_status": [
@@ -695,7 +699,7 @@
   {
    "name": "Google News: NPS PPF India",
    "ok": true,
-   "note": "9 items"
+   "note": "10 items"
   },
   {
    "name": "r/IndiaInvestments",
