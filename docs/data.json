@@ -1,12 +1,27 @@
 {
- "updated": "28 Dec 2026, 02:08 PM IST",
+ "updated": "29 Dec 2026, 02:11 PM IST",
  "top": [
   {
-   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
    "sources": [
-    "RBI Notifications",
-    "TaxGuru"
+    "Legal Wires",
+    "RBI Notifications"
+   ],
+   "source_count": 2,
+   "official": true,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 44.0
+  },
+  {
+   "title": "Report on Trend and Progress of Banking in India 2025-26",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "sources": [
+    "Adda247",
+    "RBI Press Releases"
    ],
    "source_count": 2,
    "official": true,
@@ -14,7 +29,37 @@
    "category": "Banking & Regulation",
    "priority": 1,
    "age_hours": 0,
-   "score": 39.0
+   "score": 36.0
+  },
+  {
+   "title": "Personal finance changes from January 2027: How new income tax, banking, credit card and UPI rules affect you",
+   "url": "https://www.livemint.com/money/personal-finance/personal-finance-changes-from-january-2027-how-new-income-tax-banking-credit-card-and-upi-rules-affect-you-11798469272461.html",
+   "sources": [
+    "Livemint",
+    "Livemint Money"
+   ],
+   "source_count": 2,
+   "official": false,
+   "official_only": false,
+   "category": "Lending & Credit",
+   "priority": 2,
+   "age_hours": 16,
+   "score": 33.5
+  },
+  {
+   "title": "Jio Payments Bank cyber fraud:  ₹3.63 crore siphoned off in 17 minutes; are India's banks prepared for rising threats?",
+   "url": "https://www.livemint.com/money/personal-finance/jio-payments-bank-cyber-fraud-3-63-crore-siphoned-off-in-17-minutes-are-indias-banks-prepared-for-rising-threats-11798477000853.html",
+   "sources": [
+    "Livemint",
+    "Livemint Money"
+   ],
+   "source_count": 2,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 16,
+   "score": 29.4
   },
   {
    "title": "New Banking and Financial Rules from January 2027: Digital Fraud Compensation, SMS Alerts and Other Changes",
@@ -29,87 +74,15 @@
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 20,
-   "score": 36.6
-  },
-  {
-   "title": "Pune Couple Arrested In Rs 92-Crore Bank Of Maharashtra Cyber Fraud Case",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHVXaXR1UmhsLUpVdlZxcFk3ZUlHclRsbFBGQ3RtaV9qR3BjRWZkSlQ3VDhRM0gtXzN0YVdrSFdYOWRiWFhOMC1tSzRmRTRjSllCYlgzQ0FPMWxkazV1VTlBZllLVDkzdkRVVEg0alJlR0pJMWZkM2pueDJzbjJfank5UHFPallreFNiY1lXdkY2Y25rM2hpb2dwTkY4QmNMM01GdURfUVp6NXNBQTNMNDgwVdIBuwFBVV95cUxQamNRc2R1NWc5al9mMFFjQXAyNTNCaW1pNXNaRmJxTG5CNGtLS2R4UGc0SkJSOWxzQ0kxSDZBUWZ6WlVyVUh4Y2pqSjJRUzBYWi1TZlFJZGd0RUF5dWJFNWVnQnAyNkI1bkZyZVRNRzBQYlhpRXlRWWg1MVI4UzNkZEVxUGFkejN1SzFNS0tjX0hNS0dBQS1qUklDSzRjYmlmcHEwNTNWZk1rWDByR1BwMlRMNm9jY2ZoeExz?oc=5",
-   "sources": [
-    "Hindustan Times",
-    "Livemint",
-    "NDTV"
-   ],
-   "source_count": 3,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 26,
-   "score": 29.8
-  },
-  {
-   "title": "New UPI rules from January 1, 2027: Changes in SMS alerts, email notifications and more customers should know",
-   "url": "https://www.livemint.com/money/personal-finance/new-upi-rules-from-january-1-2027-changes-in-sms-alerts-email-notifications-and-more-customers-should-know-11798379436189.html",
-   "sources": [
-    "Livemint Money"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 3,
-   "age_hours": 17,
-   "score": 27.3
-  },
-  {
-   "title": "CBI books a case of fraud in Indian EXIM bank fraud case",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDFpamg5UXM3cXdodXppanc3b0FfQ2tBc016T1VSMlp5V0Rhay1XMzJMOU5GQVUtS2ZLWkVjSTk2Q0Z2VjZrUFU1QWhSbnAtRTBBLXNiY2FVaUJhOU85UjBjT3lqQ2dKQmgtSENrblFyQnhtLU1md0RzaVVPanpJNlNsYnlfYmd2bTZOQlFfZjJXTzduWnNfckdzUURuRmhGT0hZ?oc=5",
-   "sources": [
-    "BW Police World"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 2,
-   "age_hours": 1,
-   "score": 25.5
+   "age_hours": 44,
+   "score": 27.1
   }
  ],
  "industry": {
   "Banking & Regulation": [
    {
-    "title": "UPI payments in 2027: New bank alert rules, SMS notifications and what users should know",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOandSR19iY0xFT3JmNmFhN2tvNUZpX1JlS29qSEJINElWMUxQa0tGMEJwWkZuMVBhMjVJMEhjaGNBc2RvS1ZFX0UxM3pWVlJnbEYycVlsMUhRMkhsUjJDZzFBWHhBcUdpa05aVDR5ZWlGOHpfekFNcEhxb3VqUjBkTjcxSFlfakZFclV3YVpuamN4cmhXMTJtU1NtQnM0U3ZjY21iOWN5LXZkYm1kWVMzQUg0dFUtMENzZVo3Y21hSWtlU2E3Zk9iTXFtakRFRmt4Z2plUNIB2wFBVV95cUxOMXEtLWlvMmdaTTQ0WUVad21qLWx5TFhQSUpxczJKUjNCbnZySjFqZW1hdFpQbHBBcUJBNERlNnBTVUtQUGNUaTdOV3hTbG5LRXlaTjVmcHV1Z19hcENYUzdoUHpSdzEzRXRIWE1kajRza3BhdGVFZlRnSzJ6VjhNLWp5NlAtMnhYdzQ4ZzFVRWVETl9zLVJFY1JWTGhfNGViaFhMdnZDRXN5Yno3R21EYjdFS3hxRU5hZWgzNXl2d0NKcFNEMEhNWTU4dF85RmtFV1hJSkNGbHl6NVk?oc=5",
-    "sources": [
-     "The Financial Express"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Banking & Regulation",
-    "priority": 2,
-    "age_hours": 5,
-    "score": 23.6
-   },
-   {
-    "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs0gHEAUFVX3lxTE1JZ1g4RU1WOW4zeHNOYWVuYkRQMXFUcmxEQ1paNmRsT012NkZwQU9wQl9KcmFxbnZCeUk2d0JPaV8xdW4zWlJ0b0MtejNlVDlBbm5FS21zckJFazByYk92Y3NxNDA4YWFDNXRveFM1WWZkUUdrbm4za2J2NU5FY25zTmNrYloxNlpoZlRvb01kM2pjUEJyME95ZnFjV0g5WkZ5SnIyaDRXMWg2RkwtdXpwcFBxZ29ya3g5SjVET1RLV1VVTGw?oc=5",
-    "sources": [
-     "Firstpost"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Banking & Regulation",
-    "priority": 2,
-    "age_hours": 1,
-    "score": 22.5
-   },
-   {
-    "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+    "title": "Bank NPAs fall to multi-decadal low of 1.5% in September; fraud cases decline, RBI report shows",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZjk5N19pc1d5VGhMbXR3NUxoSnpFQmZuN0hBTGUwVkZVZlBWcWJaTzJkMEZLTjd5UXNxeVBrV1BabHBfNkhZaFBGbVRGdTc1ZFdaN0lreUI3SFpOakFsQWJ4Skl3ZVF4U2FuV0xocWNiZ1BfNTdaUjlZRHU2T3dneEd3ZUpmY1I5ZGxmNTVzanRKdVZjQ2xFcTRsZVdYYmY0ekR0SU9HY3NzUFdjZGhoSEFnNzYzZnItQXNBTm5TX3ZBclBEX2lfcDAtMlNDNlIzS2dOb0NPR0QxMVFZZFgwME5PZWR5M2vSAfQBQVVfeXFMTWl6N0k5UVd1bldUbHE4QzAwLUxTNTBVNFpUZ1NQMXdVaUdKZGNLYThoQXRoWmlCaEZOM1E4aUlSZ1ZTbnk0YWt4MUtYVGxaN0ZlZTFnQUt0WGVqQVA0TzFLN290bnlPUnVHSVpBTUZ6dVQwV01GeVVDWTFLQ2tMc05SbXFmQk5OMTI5RkFMN3ppT3BFcTJNVG5uU0dXN1h4Tm9UX05YR2dxSm5IMzZmcWhlV2s5LUtZbGZUNk9YNEpBZjhBSVdZb1A1VHl1WGtBekFHUkpwUmJmdlR1anhidUU4MlZoOU5tMm9jUHpfYmZERTh4TQ?oc=5",
     "sources": [
      "Fortune India"
     ],
@@ -118,53 +91,81 @@
     "official_only": false,
     "category": "Banking & Regulation",
     "priority": 2,
-    "age_hours": 3,
-    "score": 21.8
-   }
-  ],
-  "Lending & Credit": [
+    "age_hours": 4,
+    "score": 26.9
+   },
    {
-    "title": "D-Street's decade-long winning run at risk as AI hedge fades",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+    "title": "Cyber fraud compensation from 1 January: When do customers get full refund, and who can claim  ₹25,000? | Explained",
+    "url": "https://www.livemint.com/money/personal-finance/cyber-fraud-compensation-from-1-january-when-do-customers-get-full-refund-and-who-can-claim-25-000-explained-11798448937734.html",
     "sources": [
-     "ET Markets",
-     "Livemint Markets"
+     "Livemint",
+     "Livemint Money"
     ],
     "source_count": 2,
     "official": false,
     "official_only": false,
-    "category": "Lending & Credit",
-    "priority": 0,
-    "age_hours": 6,
-    "score": 23.1
+    "category": "Banking & Regulation",
+    "priority": 2,
+    "age_hours": 23,
+    "score": 26.4
    },
    {
-    "title": "Want Lower Home Loan EMIs? Read This",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1JvUHpEVVBJeU9UQ2p4VkpsX01Ec1BFcmkwUTZzVGkwdHNSUTBkZ09jSGo4UWNrWFNaVzIyVTBZcmtyWnFEX0dxRzhfRGZxT095eDhzcUxmTkd2TXlBLTNSai0wWjMtd2JRS05HbkJMWUNQVk15OTdNY2tfY0pYQ2p1eE9pNnJYQ0dQRlRObnXSAZMBQVVfeXFMT1JaT19jOFdzZ28wTUc1eW1pbk00UXprMUZfU0tabnlXX1R6YWFjWVoxb3p4OVZrY0xFaVh2QU9PRnhYcWhSWUdYRlJFTnBsV3RlOHNBNlpBRFk1NTRlZWd4a2xrUU9WMERDZU8zdmlEU1R2TmJmMFBnNGU3dndpMFF4bUNjWlppNjNVbHQtX1pHYWY0?oc=5",
+    "title": "Burger, Sanitiser, Tissues: Maharashtra Bank Fraud Accused's Demands In Police Custody",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaUx4Z2loS05jTVAzMnduNkZKOGo4RTNPcDFjUjV1UGV3b2dKejZjZURlb0xPalJfZ0VNejNCRHRlbmpiRzVwdWJpNUV4dGxyYUo0M09VWHBBbzVVUmpLMUtTSjNsVG9VZTNiRTNvT0x1Mmt1UV81Sk5wdmUzMmRQVVdmX0VHbXpXVHkzWTV4YUdSYmUtQUo1d09IVTIwSUd6cFZ3Y2JmVHIwZ2ZOdjdmcUpRdERIR0d3WEJ5RmYtYWHSAcgBQVVfeXFMTXBhZzdLM0g3eFVwTnR0UHhTNVJEMHU4Mll0WXpsUXpRZkg0OEVPQmpaUl9wd1pLMFl1d0NvQUY0dWhQS1dtakYybGszTDdIWE50am1WZmZNQ1J6c2NuTWFnWWljSVBERF96YUNWYkgxYTdkdHRtRFZGOHhlaEZxYkFjRXEzUEZoNFYtbGQtd0diNmN0dFpjcEZGRHl5WVJ4RllrQmpjRk1BdC0wOEgzMC1sRzhrWUFsVERFbWF6eWxxQlh4aW9zTDU?oc=5",
     "sources": [
-     "Rediff.com"
+     "NDTV"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Banking & Regulation",
+    "priority": 2,
+    "age_hours": 1,
+    "score": 25.7
+   }
+  ],
+  "Lending & Credit": [
+   {
+    "title": "100 crore UPI QR codes vs 1 crore card machines: How UPI is rewriting India's credit card business",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdGEtcU1oZlZaZTVDaDExNU10aW9paGVBTUU4aGFwcjAwOFFoNnVTRGFqTUhwZG44S0VvbHNDTXNSak0xbDBVTlRVaVh4aGk1WElidWpNOXZvbFhZT0hIai0wc2dtNElwYVNFRm9NUFZzcWVsVkFxanRyb05LbHZvbVAyUXZKTk1rUThaeG1fNkp2Y2RIdmdJNHloZjRhaWVVX2tHTUlwaWdkSWtGS0NuMVhqRnRmQzZYTGIzVjFEdFJrV00wam1UYUNLWC1YeGFHRnNVWnNzUTdsNThYMkk1b3FXRU54QnBVMmZTU1RET2tXdi1vOTlv0gH8AUFVX3lxTFBVaVFETnVreV81M1F5X2ptVEtHaUg3T0VHUmNmaFBYRlZTdFE5OWdxQUlXYjY2V2hTUk9yNjlBR1RNVTQ1U3F1cWwxSW12UWVmWDZTcGk5dkRhWEswM1RITDNSRXpVQ254RUhKU0ZuWlJjMTRQa0g2MG9RckJ0VzdZc0tyMTc3MVRYejdVd0p0LUdtU09NSWpRT2lvbGxnVS1vUTZOQmF2TW5SM0Y3MXpUUmUxUkhQbWdFeGJTZWVHUUlQNXNjblA0eVZscFpOZTFPdlp2Q1YyT3JOQXNfcU5pYWNTRFBvTHhqNVZ3NlNMbTZIVkhfUjVYcnV0OA?oc=5",
+    "sources": [
+     "Business Today"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Lending & Credit",
     "priority": 0,
-    "age_hours": 4,
-    "score": 14.8
+    "age_hours": 2,
+    "score": 15.3
    },
    {
-    "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook",
-    "url": "https://economictimes.indiatimes.com/markets/commodities/bullion-braces-for-choppy-holiday-trade-focus-on-fed-rate-outlook/articleshow/137094234.cms",
+    "title": "South Korea eases visa rules for Indians with HDFC, ICICI, SBI credit cards",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDlaU3JVMGtuMVZLYW9YM3AwTWdsbmd2aHdHX1VRMkRMSWQxTGRTU2xhaDVBd0JadEV0Z3A1Q0VuMnUwMnV1RmRxNTVnSkpPeGtiZTMyZ1lCRm1heF9hUHFBRndvUkxORDRfWFFvQnIyN2Q2MXJxYjFTc3hEX0FEd0VBSmx2TldNSE9jQUM3WUZ5SGM0U3dFWnZnYUlPSnVjVkJ3MVZocmpyY3VkSGREUjY4RlBtUS1acjJxdlMtTFhDQ1hXMVI1TEtBQzFYR3hBREVtQTln0gHbAUFVX3lxTE1tWVVaTmZrZUVkdDlnc3NlLTBPMWpsaVF3UDdJMS1seWFQenlDSHY1NFdEUkhHbkQ3VEVjbFBPX2xOZnNDMHB5elU0WWF5YkZsWjR6UHNsb1d4UE9yUzZEWUNIalhNVTNjdnBiTldfY2lGbHJVMWJlNlNubE5sWW9RVzVDVVZKbXdEYThjc3pUZHF6R0JyRG9vUk96THhrc2hCcWltbE1MN2ZkcnczZW5odVpoLUFsWVY0N3dnZEVPLVg4MzBCMGZDaGZNeWZHWlRHQUxsaS1YQVBIUQ?oc=5",
     "sources": [
-     "ET Markets"
+     "Business Standard"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Lending & Credit",
     "priority": 0,
-    "age_hours": 7,
-    "score": 11.3
+    "age_hours": 1,
+    "score": 12.6
+   },
+   {
+    "title": "Premier Explosives shares rally 13% on new order from Defence Ministry, multibagger stock up 1,150% in 5 years; buy?",
+    "url": "https://www.livemint.com/market/stock-market-news/premier-explosives-shares-rally-13-on-new-order-from-defence-ministry-multibagger-stock-up-1-150-in-5-years-buy-11798518790375.html",
+    "sources": [
+     "Livemint Markets"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Lending & Credit",
+    "priority": 0,
+    "age_hours": 2,
+    "score": 12.5
    }
   ],
   "Payments & Fintech": [
@@ -180,41 +181,41 @@
     "category": "Payments & Fintech",
     "priority": 1,
     "age_hours": 2,
-    "score": 17.2
+    "score": 17.3
    },
    {
-    "title": "Cyber sleuths in Bengaluru track AI-powered attacks on fintech firms",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDBzN01vbGp4bmZWc2h4VG8zcUVIN215WDlSaHVGVk13VVE0VjRyb0VVT3ZxOW5TdG9JWGNlckNBOGxmaloycHlpYjZMa3hxMlYzZkhFeGVCTmh5VGk1YUJYY3ByYWRaOXNtVjNRTFE0cUNwWFFuQlNxZ3JaOUlkdjFCUGFLZkZFM2txb1piV0JZRV9HWndNeG1VZWVqS2xpak5UdGhaNVBBNzjSAbIBQVVfeXFMTy1WMkZ3RWk5cFE2MGstRk1VS2FTY0c5cjVUXzlLMHZPWVd6WGZhY2ZxNVkzc0tiT2h6VkhoR3REZmZGOGVZNHJ5UWtEaU5GRUZTMGRVT0Y3bEFEWDVRWEFSUXhKVXQxalFSOTlkeC1MNWlyYnJRWkg1RVdJTFNQMnlYVTJqeTQ5a0d1aHdSQWxXRDc0bTQycEZSS1FGd1Q5WGI2M1FJd0hrbi05NXRSZ1pIdw?oc=5",
+    "title": "SBI revises restoration deadline thrice as technical glitch hits YONO, UPI payments",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GNF90eGRkbm5scTNGalVWZlRzeVlSRU5OMFVOQVlGaFk5a3dtbHd6MU1xVWtaZm1hRW1RMVdvc0lYQTlzRWVfU2psdHpPTWRCMEpWZFAwVkRveEpqM2o4WVhMam5QQ1ZHa0poSUVHak1TQ0ltRF9lTHdaRDA?oc=5",
     "sources": [
-     "The Indian Express"
+     "https://www.newsage.in/"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Payments & Fintech",
+    "priority": 1,
+    "age_hours": 13,
+    "score": 14.1
+   },
+   {
+    "title": "Cupid shares: 304% returns in 1 yr, stock price jumps 5% ahead of F&amp;O entry; what's next for this multibagger stock",
+    "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
+    "sources": [
+     "Livemint Markets"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Payments & Fintech",
     "priority": 0,
-    "age_hours": 9,
-    "score": 11.0
-   },
-   {
-    "title": "UPI Completes 10 Years of Digital Payments Revolution- Globally Recognised as World’s Largest Real‑Time Payment System",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96TDVCN0ZqWVF6dGZmbEhoeThodVp4aG9PZG9vZlZSeXI3eDdmMmZndjRIZkRqb0VkeUhWMzVvR0pEQWdsV0xWbDNSNVJ1RlBFRlZ4NEh5MHhOb2dTOUg3azF3enBIQUppNTBMUjhuN003eFJDVU9kQjk1QnkzQQ?oc=5",
-    "sources": [
-     "Press Information Bureau"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Payments & Fintech",
-    "priority": 0,
-    "age_hours": 9,
-    "score": 10.9
+    "age_hours": 4,
+    "score": 12.0
    }
   ],
   "Investing & Markets": [
    {
-    "title": "Stock Market Live Updates: Sensex gains 150 pts, Nifty above 25,300; IT, bank stocks rally",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+    "title": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,200; PSU bank stocks drop",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
     "sources": [
      "ET Markets"
     ],
@@ -224,13 +225,13 @@
     "category": "Investing & Markets",
     "priority": 1,
     "age_hours": 7,
-    "score": 21.0
+    "score": 20.9
    },
    {
-    "title": "With India’s Investor Base Crossing 25 Crore, SEBI Chairman Tuhin Kanta Pandey Calls for Evidence-Based Regulation at IIM Bangalore",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR1hMdWJnUmJfVjhDU192ajdDS2lUR1B5N2hLdHROZ3dsVG0wOFF3b2NTUGlRNjU2amktVVlHR2czOFphV1ZORGR5TU15TmUzVm94UUxEY015d1U0ZThTRzROTWFYQU1mYkhQMkZYRFlTMERWQlRTLUVVU1Z2RVpNcVl3SXJOZW5DR1lzNkNpMTI3MHhzNjFjVjF5LU1GbnNBSmF6Wkdaa1RPVnhXTDNGZE1YaDNFQ0ZsNHZucjI2RTV2d1V5OFc1d2d2X3pnTlBpTHB3cQ?oc=5",
+    "title": "SEBI Circular No. HO/17/11/17(8)2026-DDHS-POD2/I/27049/2026 - InvIT conversion vote and exit offer rules revised",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVUJDWHpwbUExa2dzX3Zkb2kxOFhvN2FYY3VTeEhfekY1RkdlaFREY19GbGRhRkRNbUxIWUwyUFpEMHc4cmxfLXM1U2tFdkVIdG8xMW1KRU4xWWJHckV5QXBJOVE4SzJhN1dra1o3NjFYTXFyLUtMd3gwejdoY2Y5a3c4V2dVREo4cU5SQktMYXhMMkl1cDUxTTVIV0JRcDFXRktFVFVZT3ZyTkx1SEJpcDlkNklRZVBpWFRjYjJ4ZjVCMk15NFdWRkczMVZQUzhPSXlPM3pMbmVYcm1GNnBkUjZrbXNLZ0dhUS0yRWZRVXpTeHp1UFRV?oc=5",
     "sources": [
-     "Prittle Prattle News"
+     "CAclubindia"
     ],
     "source_count": 1,
     "official": false,
@@ -238,119 +239,147 @@
     "category": "Investing & Markets",
     "priority": 1,
     "age_hours": 3,
-    "score": 17.1
+    "score": 16.9
    },
    {
-    "title": "Mutual fund SIP stoppages outpace new registrations for second month: SEBI | The Daily Guardian - newspaper",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ2lnWXRLT2txUVJ3LWFUU0Qxa01sbXdYNGRfSDlmeHczR25tOHdDNVZ0b2Vlb19BUm9JdjkyZ0FjUlptYnNXTzJqWUZRZXZydEtIc0JjQ3pKZGFiR3VPZ3hMR0VoMVV3V3pUZWhIOVVTYTB0a3dqSGZQcXFGQndoTVJEd2ZIelhDb0pHeDh0bFU2SkVNUDNEWkR3aUJkWXRXdmRIamxEbFFBYy1vQUZHVmtXcnFRSmFaNE5sd1VBd1loR0V2eDlTTktfaEVIU2s?oc=5",
+    "title": "I'm 21. Can I build Rs 50 lakh corpus in 10 years with SIPs, stocks, gold and silver ETFs?",
+    "url": "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms",
     "sources": [
-     "Magzter"
+     "ET Wealth"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Investing & Markets",
     "priority": 0,
-    "age_hours": 6,
-    "score": 16.9
+    "age_hours": 0,
+    "score": 15.9
    }
   ],
   "Insurance": [
    {
-    "title": "Stashfin gets corporate agency licence; to enter into insurance distribution",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeGVURURfOGc0ZlhDZDZWMFRxaVlmYWcweHRDRGhLQjdxRWhfV3JDV3podWJSalBNcDlwajdFNHk1U19GSWlnbENBTmdPM2dXQWNuZWtRMTUxT08zdTBmS0RqeU5hNVNYZ3lYdEFnei1fZTRjc1NRYWQ1NjZwU1pNNGRWVTRIeENmR3hwbnA3NENveXlQdnFWYlBpOHY5YVRHRHF3anRSSnZtZzB6dHc3Ujg5VmplSEQ2OUlldHZxb0p6VTBMeGV5UVNBRVYzbUVVd3fSAdcBQVVfeXFMTTkwdDBZTENLQUd1TGdyS212MFlOeTZmaGhiQ3VYMjZJcFJRUFlmMUJFekYtN3Utd0ZNTVZpc21XcHVZb3J5N1VFajJ4c1NNSlRSNXV4bDUyandnWERrUkV5ZkRhaEZ6Yk5XazM5dEdZZ2FhcnhhaFVJbnRkRnhSdFM3UDgtQ1RnTTVkaEtEVFRTaEJzQlFRLXFDOVVST253RW9GX2pqRXk0eXBfLUdfWXZib3NJVFFla0M3OUtPYXNsNmZJeExkWl95ZmwwLVhVeEV6aWxUVXc?oc=5",
+    "title": "7 key insurance changes in 2026, including mis-selling penalties, better protection for policyholders, new",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMlY5ZWRsQS1iN3FpY0ZCcUZaX243bTlPRFJfejZQN19FaWl4dGRkeDRhQ1VLQzh0V0l3TnQwX3VMLVVFMnRZTzlxVnhMRWdyMkd3WUM1LURyU0pHTE1UZnJWeDVnSUlteVdOWmowX05mTGVuYjVNcEt2RXEtOUFMVTJSWHNvUVZnY3RLMXlKZ0Y0Q3NaUE1FVzhPTDFrNV8ycTBCbmYyNE5DRko3bHllanVvM2dsc1BfV3ljWlZobzlqZTJUalprQm5JTGdBRWN2T0tPYTFSMndCMTdSWHJZeW9yNlJIODZJdWZSSG1vZEo0NDlFbWVSOHNTTGZNWDZMYzdJVkY4V2h3d2RnbjZWV3BtNndLdHV4bEQ2dmFremVoVHl0dnpMM28xSU9JandwZGN3V9IBugJBVV95cUxOSWRvUUpRZjl4N0VqM1NBSVZ6Yk55aHRmNjdLUGI1V1RqSHN0anpQbWdlbEg4aExTSVVZeG9xMEp1U1cwRnRRb0lxVC1pTmV2NnlyRnNmTUgxRTlUd2tueVZlX2Q2YVFnai05V3NtZi1kT2RZd3AxN1Y5MFhmRmNTeHphd0s4VFkyTGFtdUNWZUxhbUkxNndISWxxSjNQa3Z2YUwzRFdMQ3RQZDBtUkgxVXJ6R0pwdklLaFRQZlBVRDEtQVZQMU9fLWV2NE9xTWswSkpYQUpNcno4MU13c1VZajRiTGZBaEF0ekR1S2JKMWtfMVdrQ0xScGpFR0ItYzVkZ09IWXJyWmlvczUtdHZrMlZsNkJJY3ZGNUpqd2wwYkp0cTE5dWtVQVhNUlozd1VBQ2R2VExOZV9VUQ?oc=5",
     "sources": [
-     "Rediff MoneyWiz",
-     "bfsi.economictimes.indiatimes.com"
-    ],
-    "source_count": 2,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 5,
-    "score": 23.3
-   },
-   {
-    "title": "IRDAI told to clarify response on minutes of 1978 meeting on private cars' insurance policy",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcFVkZGpnb0E1MzlHRl9OZG5mVjBiMkNYcXZPWDBpZ2c2RFpzVVN4YzRNbGJOR0tDQkE1b1NxcEVXeTJ3QWpWdmx0MXJuaS1hSlZFU2lGQ3NlVHh4T0JsQVloVzcxZzJOZEtnMVY5cWhNQlRyZlcyVENLMDJReU9vZ0lDRTRRVzVtZ185OGcwZ1pTR09GVnA1UW9uVjF3ZExnMThoYXFjTnAwTzh1M1NwMGVFYm4zS2RsM3llYU1Ba0Q1VzdMM09TZmFMZUJNaGR1aVBrT0dTS1htOVRJRXBzMDVSVEFJd9IB6wFBVV95cUxPWE1ZMlh1bnRXeWh5SWpLZGtHZU90SWNmRUVwOUtsd2x0MVRQTGJDZTdYWEE1T2swU0xDZUx2MUxzZDRiREtEV2N3TFlETmN4X3Q3RU4yZmI0RXVESEZhMGRfa2UwX21mLTRNYk02bl8tTXhTOTFVSzJraWhDUFp3QWRQRnViMkxTdnVleFlIcjR1ZURtcW1ESHBTZlJPM21SNlZwenAweTYxa1dsM1ZHQU9nWXFiTERKamRTWEU4cC1HOG9lcjhVbmFycWRkQ0Q2M3kzbU91Z3JRVndXNmdRZlBnb0piTU5DYnBn?oc=5",
-    "sources": [
-     "The Week",
-     "bfsi.economictimes.indiatimes.com"
-    ],
-    "source_count": 2,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 19,
-    "score": 18.6
-   },
-   {
-    "title": "Doctors flag health insurance hurdles, delayed claims in Ahmedabad",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sdk5VaXZYODhMblRnZWxSYzJXVEhIeGdHRkNVSWJUd2haSGRHMmMtUXgxTXRhN0daSnFySkpEclQ0VWlmdnlqcWFSM3FlaWU2aVhkT0k2akZLWk9iTGJqU1gtOEpDMkk?oc=5",
-    "sources": [
-     "Daijiworld"
-    ],
-    "source_count": 1,
-    "official": false,
-    "official_only": false,
-    "category": "Insurance",
-    "priority": 0,
-    "age_hours": 5,
-    "score": 14.4
-   }
-  ],
-  "Tax & Compliance": [
-   {
-    "title": "Budget 2027: 5 key income-tax issues the government must address, from clubbing rules to the Black Money Act",
-    "url": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-5-key-income-tax-issues-the-government-must-address-from-clubbing-rules-to-the-black-money-act/articleshow/137100592.cms",
-    "sources": [
-     "ET Wealth",
+     "CNBC TV18",
      "The Economic Times"
     ],
     "source_count": 2,
     "official": false,
     "official_only": false,
-    "category": "Tax & Compliance",
+    "category": "Insurance",
     "priority": 0,
-    "age_hours": 1,
-    "score": 25.3
+    "age_hours": 3,
+    "score": 21.6
    },
    {
-    "title": "Belated ITR Cannot Bar Fresh TDS Credit Claim Before Appellate Authority: Delhi High Court",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0FLaHo4QUY3VDlMc0FHYjltMG5aUDhqWFprVmliS25PYlZ6QjhCQUZwS19XNFpScVNmVGc3eWdJNHJISEpScFB2d0RWUmlha1drN0VPVUdRVkVqTzEwRXUtOUUzRUxhcGVJSERpV2VkdktVY3NQR2tlVFZ4NElydmRSTEduSG5zajI0bW83MkVGY2VLOGFGZUJfT1dOVlk1cUN4YTlHSm5DNzR3VWlhN0dDZi0xa3ZZV3FZQ3FHSlJMM0QzU2l3NHRMLW0yS3IwQ2g5M2cyQjNvck5WYzR1R1V2SmFOcEpzOVM5X9IB8gFBVV95cUxOR1I0R2pCMGlNdWd5NXAxMDJ6dDBpMTBsRUk0ZU5UbGJRR3p1enQ4QU1odXBxMEhETDBRT0lOT3c0QXpIUnZmWHFXc2Ziam9BUWZPcThROHNWRGVrdlpYcE5TbU9oTlRkLXJlWVVoZXRRdV9Sdm9HdVl0WXRUaUp5elBocVViUXp3b2dLd0tEUlloMWtYVVd3eVp1eTFETFRYOGw1dnotQ3pXb25OR01vVWk4em9nRENPM3NHRVV3VGNBVDFHQ1JDUWl4cWVxdGkzSTlrSEliRXBGMkFNX1NXSG5CMGxYVUhXYzZYZHF6aGlLZw?oc=5",
+    "title": "2026 was a year of reckoning for insurance. 2027 will test Irdai’s reforms.",
+    "url": "https://www.livemint.com/money/personal-finance/2026-was-a-year-of-reckoning-for-insurance-2027-will-test-irdai-s-reforms-11798112037592.html",
     "sources": [
-     "LiveLawBiz"
+     "Livemint",
+     "Livemint Money"
+    ],
+    "source_count": 2,
+    "official": false,
+    "official_only": false,
+    "category": "Insurance",
+    "priority": 0,
+    "age_hours": 22,
+    "score": 19.8
+   },
+   {
+    "title": "Stashfin Gets IRDAI Licence, Plans to Offer Insurance Products",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUl2SkYzVnIxOTdlQm5iemVBa29EeGJfelkwQlBqdkZwUXltSlNhNkVrVEoyNlVpeXBIWlNFZHBsRHVTcGQ0M1BVeXhUcTVKTTUxV21sMmtfOTR5SkJneEVLMnJWbHZIM01TcUd4UHRHTENJaVFyOVMwYmxnSWRUQ3FNQnVCRTRWTGZzMWFTVURLMm40aHhVMHJIWQ?oc=5",
+    "sources": [
+     "India Business Trade",
+     "Rediff MoneyWiz"
+    ],
+    "source_count": 2,
+    "official": false,
+    "official_only": false,
+    "category": "Insurance",
+    "priority": 0,
+    "age_hours": 29,
+    "score": 16.1
+   }
+  ],
+  "Tax & Compliance": [
+   {
+    "title": "Income tax changes from January 1, 2027: Key deadlines, revised ITR fees and disclosure rules",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3NpeWpFS0pIYmVIRzRwdWE3ZWhwUjdLdGpuLUJRNS1tb3hhWlk2bnVGTVdTTXFPVDduZm1kaGo1Y3ZFeWxVLVB1OXdXaWt0QV9TRXpBamdGYU5UUkpNM1Z2MGp5R29ERmhWN2FkbzdyLUwwd2Q2Y056NFIzbEgySkhGbXRNX3Z4WkNHRVZOdlFPNFBGNHhnUGo0YU1hb1BJLUVxWdIBqgFBVV95cUxQdUxBeVE1TWhvTUVGZDZiZDd4WGoxalFnZFZ1Zk9GeGdfQl90eElOVXRUNng0WFF3R3oyV2lGVFVrRDVaUzBFTXFVakZMYktZV2hlWi1sY1BJSmFxdXRsUU54WDdTNDdiMDdhaDhqXzZqd3V4MXlhTDlWQ0l1a0I0ejBqRFQtbk5XWWxXZXFMV0RFZ2ZlR1ltNXNndDJZTzFKaWpjRUtTUndOQQ?oc=5",
+    "sources": [
+     "Mathrubhumi English"
+    ],
+    "source_count": 1,
+    "official": false,
+    "official_only": false,
+    "category": "Tax & Compliance",
+    "priority": 1,
+    "age_hours": 3,
+    "score": 19.7
+   },
+   {
+    "title": "Appellate Authorities Can Entertain Fresh TDS Claims Despite No Revised ITR: Delhi High Court",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkJUN1B4OFNOWkdPWnhyT0JaZmV5TWprcU01MmV4bjlkZk9OX0pPRjRUTERqUExBenlrQmd4NzFZeTQ0T1JPaHhRMEdyb3pPZ1JPSm5GTDE4a3lVWkp3MkhtRmViSU1Hd1puODZyVFFkVERsXzJnX1pOVk5TR2hOYm1sWlNCSXp5UkJDMlFJVmVGTVZWVGZ1ekxSX2NYREI4bnR5WkxxYjNfNTVMSHppVA?oc=5",
+    "sources": [
+     "The Bar Bulletin"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Tax & Compliance",
     "priority": 0,
-    "age_hours": 2,
-    "score": 18.4
+    "age_hours": 0,
+    "score": 18.9
    },
    {
-    "title": "Income Tax Portal DSC Errors Disrupt ITR Filing for AY 2026-27",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjN5VjZaQmN3bjZOcW8xeUxWX3RZYThOSkhmTEtoWU1ITUd4QzBTSXMtY0Y4R0xKUlg4OVJPb3FXMTlYNjVfcEs4bmlyWkNTZElnS2FZdGNNbDBXSWZaSkFkbnRvX21jZ1dNTEI4bjNvTjhyajRNV2NTVVNZUTJwWHZmdE00WXBpOUxfb09XTDFqZlJXR3lPcFVOV1F0VWx5V0VTaFRGWmY?oc=5",
+    "title": "Missed ITR deadline? Filing by December 31 won't save you from these 4 tax consequences",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc0dnOWtNRzNPUjB0YnZHRDNJbDBDcUZva0ttTDRKV2FlRFZLWFZSWHg0MUN4VzFnTkRuQzBlNVE1bGg2cXJoNk9sSmw5Zy1tUnV4NjdZVlkzNk1qcDY2Tzk0RTMweHJWa3ViM2FmdURLMlRqcDE2SGtNYVB5NzZUZWIweHVDMUtQa3p1RkhWV2hHS2sxdTIwZDN2eUZodTBPTW81MHFkOHBEaGF6cURjNDdGcVNGZUtTTjM2WWhmUFljX1ZneS1uMkE3N2p5dUFoWGM3WDRiX2tDZS1mNTB4bw?oc=5",
     "sources": [
-     "CAclubindia"
+     "Upstox"
     ],
     "source_count": 1,
     "official": false,
     "official_only": false,
     "category": "Tax & Compliance",
-    "priority": 0,
-    "age_hours": 5,
-    "score": 14.5
+    "priority": 1,
+    "age_hours": 3,
+    "score": 16.8
    }
   ]
  },
  "secondary": [
   {
-   "title": "Jio Payments Bank cyber fraud: ₹3.63 crore lost through third-party system breach",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZm9OczJmVG03ZmdRZGZ4bUlUN0pQVjdzQ3lubjVOTzRUTFFEOGE5WVg1eEdFVXQ4ZHpJTVVoRzdsV0pRTF81ei0tdkdLSlJLZXFEQ0kzSXFhT3AxSUFFQ1ByQVJ3QkppclBNRTg1N3UwQ1RNa2FNaExWRHVlXzMxaHNUd0lQeWtTX2VGZWN0X1BOWVZWc3hhQnZPU1pSS3dHY2FsUXRIWWVKUjZvaVNhTWdsa1RQa0xONlphdU1VenFUNnd2V0ZXZXZ3cGJTUHFwVHlzMkp6QW51LVlOd2ptUGZBV2bSAeoBQVVfeXFMT1l5eTVmR3paYzNQV3kzQmRVYXppMVd2Q291SjQxak1rY3Z1TG9tSnFtT3p3TmN2aUFzT21rLWtrVEZfd3JXTDJ4Um90TGNlNHRrcXJBNno0UWswNkJ3VzR4SV82VFlITnk1TjB3SzIwcmYxb25UM3d6eTFFZWRJc29QVldoZEdJamhjVUlmeE5vUFVVUVJEN0hMOGwzRWNkRkwyNzN1cHlBX2JiLXdRX0Zud3huNTF4YUJJa0MtTXplS2hldi12YnNQX3J0bm1oa0J6Y05Ucm5EbG5YczUxdkFWQmdEaTc5dV9R?oc=5",
+   "title": "Bank rejects credit card fraud claim over 90-day deadline, told to pay man Rs 70,000",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjZhZXZoWGp5VHF4dzBPX2VhUlZsdnJ1THlBcHRLTUl4M2ludnNENXdsR1JhdVB6SUwxN1pYNkpfSExiYklrMFFfb2Z1bkZ6OUZTM2ZRYUVrVXlKaWExXzU2aVNWaEFHaFlYYUJrNC04RWFjbVc5WGF2VUZrSkI1WXEwUndrMmEtWndMMWZBMTdxd204SE1jZmdORUE3eG1sTXBmVmxzb3FBZ2ZJRU9kV3lHRDNCUjg?oc=5",
+   "sources": [
+    "The Indian Express"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 3,
+   "age_hours": 20,
+   "score": 24.1
+  },
+  {
+   "title": "Loan-related frauds account for over 85% of bank fraud amount in FY26: RBI data",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkJqS3Q5ejF3bGl2djBvVVlxbXBVWlpRZWFJZWxTYkxUN2tmeE5PT25UU0ZtaF92UWdJQktQdV9xQVdQeS0tbkNVWFU4UVNSdXZBblV1cE5FMUNNenBHYi1uWDVkSWR1ODl3SFBFajY4eGU3TmRiNEVNYkY2VkMzbUxKYkl4cWRuRm9CdzJOTU1fQndadkREMEYwbThaRzc1MmkwNmVSN3FaT1M0azNnZTFDYW1zd9IBuwFBVV95cUxPcEptOVVkdGNQZmN6M0VmdDl3bDRwamdnTzRyM2F1SmdTOXQxZXBHczVwdWVvMlo5UnFjT2wxcmZ4MW44WHBQRHhfekRON1VFanhwWGt1dUJEckZNY1BXdV85WDZXbTRzU0otcGp1U2h6QXJhdHRaTEQ2RHhKWUU4WjVpRmtCZHl1NjZyRVJoWUZ6OVZBMlZ6VE9zajVqXzJoZzJzaVA3RWcwTFBWZi1wdVBxZjVYRGloaHBR?oc=5",
+   "sources": [
+    "CNBC TV18"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 2,
+   "score": 25.0
+  },
+  {
+   "title": "India's Banking Cybersecurity Risks, Online Fraud And Growing Threat Of Cyberattacks Explained",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSGpGaS1BM3RPeVRUTTFVc3V4b1hCTUFJU1lfNjZwODV5Z1ZsNUtEVTRsMzhIUDVlNW4tOEhZV2ZNWlExYWJsc2dENS00d2VXeGs4UUNZNEVtZ2JMalZNUDhsay1RanJPLXRHZk5sS2kyclhMOE9udDNxWWl6b2ctb1ZrdVgyWWw5TElwNk9WUWQ3dlZuMm5EWWpYWXBNMXdzS2F3R18taUpseHJ3RldSM1F6b2lhSTczLTVxUzQ1N21BWlpsZ1hwblE1U05zSmt3aU1PTW56MTZUc3RIdTY3WUdvTGFDRUxqYl9KRGducFFiUFU?oc=5",
    "sources": [
     "Business Today"
    ],
@@ -359,40 +388,54 @@
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
+   "age_hours": 2,
+   "score": 21.9
+  },
+  {
+   "title": "Three held in Rs 2.41-crore investment fraud, links emerge to Bank of Maharashtra cyber heist",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGd5c25IYlhfV1dRMV80RF9SOVBVb1E3dXdWbW5hLUdQckZFS1Z6Yl9Qa1FQNHlhLW56N1JseUl1cXNDVkd3OUZPRXByd3RTWjZuX1NaVTA3S2VfM0RQM2U1cEtmTDJsLWdvTDZhTF9MR3ZKODI3WXdkcU1vdHlUTHI4eHdXTlFyZHZydVRraGpidkxZLTROaEhfMlBjMWxXZTBITlVYMmtZQS1iLWxYSkZXaDZTUW9uN1RYaEpCN25IWU5hV1I3b0FGSnR6cGdSb1o4OGdiSFjSAd4BQVVfeXFMT1dDRFRNUmxTSHFyWXlYX0hzXzlhUEw5VFF0WDc4NFBVWGE5Z3o3dGx1VHJGQVJpek9PQnB0QU1hY2xBa3JMLUFtLXdQdWZrdVlna3B4dFE4NDVSSnRyZ3dXamNvbDZNejVnOGlIZ05RN0hUeE1iWlIzc0NmRXI4ajJtVU54bnVvbkFONjhzZWxOUlpxOXNPdVZvOE5xd296ZlNmWkFOMWFqRF9CaFEwUnBqMndERUVFLWM1VzdoQzRRV1M1VGNLNW1qOTNkQXpfaEF2VDRUemhyUnhidTdn?oc=5",
+   "sources": [
+    "Telegraph India"
+   ],
+   "source_count": 1,
+   "official": false,
+   "official_only": false,
+   "category": "Banking & Regulation",
+   "priority": 2,
    "age_hours": 5,
-   "score": 20.8
+   "score": 20.9
   },
   {
-   "title": "First arrests in Rs 92.5-cr Bank of Maharashtra fraud: Pune Police nab couple managing suspect accounts",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRFMyeTJ4aHhWUzFrR1k2NnRWd1RlSkt5TWhJWEdkTWJiT0JSdGtVdU9yWGVTWHpyd0hmTEdYSEU3eGJfNEdlY1JRM0o4R3pEODZmaUtCYy1FTTJ3VHpRZ2RPRElabWVBbk1sdFlkaVhHcDVhdWZkZXBBaEwzVkFUejVfR1F0cWNpUy1FYXRhTVB5OGFJOFdhN3JJVGZCZ3dUbnJpd3JtUEhNbW9NR203NGlqRFZMN3UwRF93WVU5aXNHcUVhTlF6Z2IxUmZEOHM1RnBz0gHYAUFVX3lxTE54ZWJlMUFFSXpzZk93Zk1YYUFKOHdTX0psRmFsMzAtVzZRSGpINi1fdnlWeUYyYko0dURDTThJbTZXYktwZmtrQ2htYUs4dy1UV0lmcHZrZUJNeVgwZHNObGpfSjRRNVN3YjJMY01LQzRKVnBDZ09pekw1S2lWQ1NlUzUwaGd4ODdObmVqZFdZTHN5NjlyR1ZvNmJXYmlUeGVVLWxNRDZ2MmRNN3pkNEtqb01xUFpvRmVFTzRZMGF0TnZZTjVRSEdfNU40Z1hVeUE3elJDVExyZQ?oc=5",
+   "title": "CBI books a case of fraud in Indian EXIM bank fraud case",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDFpamg5UXM3cXdodXppanc3b0FfQ2tBc016T1VSMlp5V0Rhay1XMzJMOU5GQVUtS2ZLWkVjSTk2Q0Z2VjZrUFU1QWhSbnAtRTBBLXNiY2FVaUJhOU85UjBjT3lqQ2dKQmgtSENrblFyQnhtLU1md0RzaVVPanpJNlNsYnlfYmd2bTZOQlFfZjJXTzduWnNfckdzUURuRmhGT0hZ?oc=5",
    "sources": [
-    "ThePrint"
+    "BW Police World"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 19,
-   "score": 18.7
+   "age_hours": 13,
+   "score": 20.4
   },
   {
-   "title": "EXPLAINED | Lose ₹50,000 to Online Fraud? From January 1, RBI’s New Rules Could Get You ₹25,000 Back",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcThQbFVuU20tOVZuT1RDWEs3RkMwck0xcmFTUS1sVjdSZG51MVZjRThkRlV2NXdLdFQzVE44NGtHcGthSzJPYWZjaGpQOVJOZm1SdmV6WXNncmVqdXo2U05FQjlFNXk3cE5Lbzc2WG5DU1UyMzhLNGlFOWtPOXdDSDVVbTNpNTQ3R1lGelBOWGxlaUgyME94a1JBT2xKR2QtNzFaSW1zWFBxeWk5azFQcUtzZDJDRjNjSXdZLWQ0YXZBalRBaGlZ?oc=5",
+   "title": "CENTRAL BANK OF INDIA, BANK OF MAHA HEISTS: Lenders block, frauds reload",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY1BUQVBEd2pUeTl2ckY4ZWhBeFJINThDdWY3eVlrcWRBY0xoT2xoVWFOQlg0U3JZajRMbGpkdVJWazllZlB6Y0VZUVFhQmkzcVRoNTNKUkFPUkZzbTF3dndaZVBaVkRQZGhqSmZsdHhiZmhfS043R1NBWGhTaXA2WmRJUXVFTHUwQWhQQjJVNlpjb1Q4UW9YTnVLZVNEelJNenFfRHRwOTFTWFc1ZzVhNXhSSm5JVXhNT3c?oc=5",
    "sources": [
-    "Open Magazine"
+    "Mumbai Mirror"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
    "priority": 2,
-   "age_hours": 66,
-   "score": 9.7
+   "age_hours": 10,
+   "score": 19.0
   },
   {
-   "title": "When do banks pay Rs 100/day for failed transactions? RBI rules explained",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVh0OHVtaGk3QU4wbFVET2Z1LXhfc2dBM3JNeDdSeU4ydkdwQTFIclhBLW1TWDdOMDlCUF9nd0JYNE1vdl8tTVBrRHlhS0NuTzdWdzdScmNveFI0dmQ1c29id1JpRUw2MXJuTHV6QVFoQVd3bFZPaEZUSXNhVnFHRlNMYU1qY2twaGF2MDg4WlY5MEFpaHlSZ0J6eHpVSzA4VHlVdTlFakswMjlReWY4OGhOWlNPTGltZFRpZDdld1R2QUt1RkdTSkRrV0tUcjdya3plRmI3TEkyUGozajZmOVBMNXg0QdIB6wFBVV95cUxNZWpsZ25nXzZRR2hDVWlMa010Vlg5aERMQzJBd0ZVaFAxQ0tJa0JZNDNOdW5LVEdUeGpNRFROaHBBTU5PZktHR29xQU5aZGU3bU9ZQVhLbC1fZDdYRmdOS2syel95aUFSOW1jS1ZOdldQT21tLTVuY3pYM20yeEJ6Z3JaRmRQdFlQdmtsNDVtZm5YN2xvRmt2NnJaWE0wRUhBUk5DLWFzRzZHeE5qZUxHRTE1N1BHdzFMc01QZkdvWkgtU3VjVzZ6YzVaRzU1S1Rid0VrQXJ6MVFxbFVkYlRvX3lYY0YtcUFpVElV?oc=5",
+   "title": "Bank fraud cases down 24%, value swells 12% in first half of FY27",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc1BJT1BqT1E5ZzZIOGNJcjQxTFFyaGdxYldfVzlaTVJSeWlfZ2F3Wm4wN2dmNG9VQVMxdHdId2hnYThHRWlpQnU5Y1h4TThudkdIUVdIUUVzc04ySGllNXU2Y3lzV2NPRkllS2ptY05VTjJxcXNtQmZmeWtmUTg1ZkdkNUJBMlZlNnhBdFFrOERxMlNhbWQ1Yk1VMGhRcV92WlNXczhpcXlTV0dHMTFzT3dQc19sQUJLNTJOUElFYkdPaHJ3R2xJdEkxZGtyd9IB0wFBVV95cUxNT25VUGxxOHlpR194NWRpVXVHRTMxSDljaWJaVlhvTG5mYXpLQ0NlZmg4MnNIQy12TEVVYnk3YnhFa3JqV1dmUnNGUWx1bWxfcVlOSDd1WDlQa3o1QnBWdWk5NzVMR293Y0FielBGZEVycnQ2eldDZVNxbTRvN1VUY292MHNkcjAwamlkaTJDWDJCVUx2RW1aQWNsVGU1cC1id3BPbkpJQldzdGcwUlhSOG1nN3FlQzFPaVFZOWhCLXplREFaRnVXLTFBWG1LZU5kN29z?oc=5",
    "sources": [
     "Business Standard"
    ],
@@ -400,101 +443,73 @@
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 1,
-   "score": 20.6
+   "priority": 2,
+   "age_hours": 14,
+   "score": 17.7
   },
   {
-   "title": "Equitas Small Finance Bank secures $50M IFC loan under RBI OFCB framework",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmFFZUFwaTh5czZvM2ZRTUoxT0xGSl9mQWpkWlNYdExCaE8td2xWQzRCVUFLYllPMjhIQUpuRkkxTmgxemVFcEdtYU1tdk1aNWQ0UGVPeTg1QTFXeFRkZnVXODBpaVlzcFhRWjliWTFvaDZvN19SSUktM2I1N0h3UXZNTEdyWFB3dTVIVHhkRWJSUXhCZ3BOdVRBT0pFZXVrM1BESWJtLWRyZEptS0lJY0NpczN0VnpDbnBIcjJUaWtXR28?oc=5",
+   "title": "Bank Fraud Cases Fall 57 % But Value Rises 56 Per Cent To ₹48,379 In FY26",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOVVMM3BnNHhJT1NWSUFiaTQydlhEdGVzUmYtZlpyUC1VQmFtLXBackNEVHRwLWdSV3lhMC1KNWd0RkNRQThsaVZnRGNON0lnaGJDVzh4ZTNwdjg2NTZQellZbUVqM3FOT3FmUDFVdFpPZGFzZ3lNT1pESG84YVJ0Q3g0bFRicUtiNnhRZHZyM0JLZVFERVdCMTVDZEo1LUFHeDJHUWdwNHVHa1JWN0R5NU03WU5HU0E?oc=5",
    "sources": [
-    "scanx.trade"
+    "Deccan Chronicle"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 3,
-   "score": 19.7
+   "priority": 2,
+   "age_hours": 14,
+   "score": 17.7
   },
   {
-   "title": "Cyberattacks impact on bank shares: Axis vs Bank of India vs Maharashtra vs SBI",
-   "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-impact-on-bank-shares-axis-vs-bank-of-india-vs-maharashtra-vs-sbi-best-stock-to-buy-amid-incidents-11798431046745.html",
+   "title": "RBI Digital Banking Fraud Rules From January 1, 2027: Zero Liability and Compensation Cap Announced - The Sentinel",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYnkzU2E3LXhSUy05TUpRV3pUTTQ5dEN2UmQ3X3UyV1drUGUtMDNTb1Q1RlI3aHdzcEFjR1J4TEFnMEgwTERsR0liQWFZS3k5eTBEeVotaHZSa0xwLVQzXzJrdjl2U05wbHFPb19hZEUycERHWjdTdmlETmZYU1JKV0pjOXE0R2JNRXFUcElmUGVyRGlnRmRZN2VpVzRIbzdPbVZrdWdiYkJIaDRybVVVRmFXRU9kMUlRT1ozVWNCV2dmcnNKSllDT3c0NDRFSlRhTDZjRmM5SFk0TFFjRmdkbmVSSHpoWm9zS0pGeGo0ZnllUdIB_wFBVV95cUxNMlJtMXN1UGZpb041WFZqZmd0YXlEWUhPNDR1Z2FjTTlCOFJFWWpucjJYdlFjZk5Cd05wSDFCWmhXSENTUE9xODlQV0xvQ09rQmZaLWRaUno5YThhaTh4OG0xeG5oQUJMNWkybm4wMHFXVkY1dFZVV2VNMmQyaEtoaEdkelp2WnVVUWdsYkk5TWFCbktzZUpNSmw2dWQ2ZV9PcFE0bXBjdGFjVkY0aVFzSEtNY3o3NkpBVkdLQWVkQi05YjhkTmVnSjFIN3VETHZsOTZJWXJUcjJseFFkOUxFZTVGbXZMS0xtQ1VYQW9tV0RqT3NsSi1DWVBvODhJdVk?oc=5",
    "sources": [
-    "Livemint Markets"
+    "The Sentinel - of this Land, for its People"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 4,
-   "score": 19.5
+   "priority": 2,
+   "age_hours": 23,
+   "score": 17.5
   },
   {
-   "title": "Gold, Silver, Small Caps, REITs: Which investments beat inflation in 2026? Only 2 made the cut",
-   "url": "https://www.livemint.com/money/gold-silver-small-caps-reits-which-investments-beat-inflation-in-2026-only-2-made-the-cut-11798368559731.html",
+   "title": "UPI payments in 2027: New bank alert rules, SMS notifications and what users should know",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOandSR19iY0xFT3JmNmFhN2tvNUZpX1JlS29qSEJINElWMUxQa0tGMEJwWkZuMVBhMjVJMEhjaGNBc2RvS1ZFX0UxM3pWVlJnbEYycVlsMUhRMkhsUjJDZzFBWHhBcUdpa05aVDR5ZWlGOHpfekFNcEhxb3VqUjBkTjcxSFlfakZFclV3YVpuamN4cmhXMTJtU1NtQnM0U3ZjY21iOWN5LXZkYm1kWVMzQUg0dFUtMENzZVo3Y21hSWtlU2E3Zk9iTXFtakRFRmt4Z2plUNIB2wFBVV95cUxOMXEtLWlvMmdaTTQ0WUVad21qLWx5TFhQSUpxczJKUjNCbnZySjFqZW1hdFpQbHBBcUJBNERlNnBTVUtQUGNUaTdOV3hTbG5LRXlaTjVmcHV1Z19hcENYUzdoUHpSdzEzRXRIWE1kajRza3BhdGVFZlRnSzJ6VjhNLWp5NlAtMnhYdzQ4ZzFVRWVETl9zLVJFY1JWTGhfNGViaFhMdnZDRXN5Yno3R21EYjdFS3hxRU5hZWgzNXl2d0NKcFNEMEhNWTU4dF85RmtFV1hJSkNGbHl6NVk?oc=5",
    "sources": [
-    "Livemint Money"
+    "The Financial Express"
    ],
    "source_count": 1,
    "official": false,
    "official_only": false,
    "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 5,
-   "score": 19.1
-  },
-  {
-   "title": "Nifty today: Index below 20-DMA; Sudeep Shah sees downside to 24,600 if 25,000 breaks; bullish on Pharma, Private Banks",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-today-index-below-20-dma-sudeep-shah-sees-downside-to-24-600-if-25-000-breaks-bullish-on-pharma-private-banks-11798424810889.html",
-   "sources": [
-    "Livemint Markets"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 6,
-   "score": 18.7
-  },
-  {
-   "title": "Financial changes from January 1, 2027: Know what changes for bank customers, UPI users and taxpayers",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd2F2VEVGc19QaGhMWmQxVzkxTzlTVkdKNi1QaFQ5RmxnMnNFbTh3ZUV4bWtPZS1NcGpJRG5DaUhGdHoxOGRLVTBPcEhBdFhuNk1VXzR4bE96ZVJ3WnY5cGxRZndJWDVqdlljalVlLUlYUWVkblRjbTAwbDlOcEFROGdRNE5iUFFoX3N6VmU4V1hsRnNhdTN2LUJDYUVGUnBUY29odEVfRHFTRXduQkVTeUVEU0V2bFd5Q1N6VjdZeUQ0TEFXeEVubl9mSkMzNEhveXM3VUxmVWpQN3FNVUdXNmR0ZUxkRnhpUDVCRFUyUWlUNjJqelFJYm5kSTZpLWE2R1HSAYcCQVVfeXFMT0lUZHZwUkJBVmNuR1E4SlRzNGl1N1NaYUtTUUU5OUUxb1hBS0xVS3NUYzZBMVktS2ViUWR6UnhidDVnWThUa282T0c5TWtsYjl3bURWVWtQM2tiU1BwcEtYU0VodktfMnhodWt4Y0FEb1FxNEFxLTFXc3oxYnNxQ1FWOF9CRmNFZm44S3F1UlJCa1o1SHh0bGlHaURyc2x6SFFmWFV3V0g3cHA4RVIwcEhMUnBnd1NoUlUxRTVFSUpFT2V5SEl4VW5MaEFYLU5xMVpXMER3MzJhWHFRT2ZhbjZGN3BVNzZwck5LNThENzhYVEh1VmZ6dHUtM2pJYVpZb3BxVW02STQ?oc=5",
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 6,
-   "score": 18.6
-  },
-  {
-   "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
-   "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
-   "sources": [
-    "ET Markets"
-   ],
-   "source_count": 1,
-   "official": false,
-   "official_only": false,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 6,
-   "score": 18.5
+   "priority": 2,
+   "age_hours": 29,
+   "score": 16.2
   }
  ],
  "official": [
   {
-   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
    "sources": [
-    "RBI Notifications"
+    "RBI Press Releases"
+   ],
+   "source_count": 1,
+   "official": true,
+   "official_only": true,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 37.0
+  },
+  {
+   "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+   "sources": [
+    "RBI Press Releases"
    ],
    "source_count": 1,
    "official": true,
@@ -503,6 +518,34 @@
    "priority": 2,
    "age_hours": 0,
    "score": 34.0
+  },
+  {
+   "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "source_count": 1,
+   "official": true,
+   "official_only": true,
+   "category": "Banking & Regulation",
+   "priority": 2,
+   "age_hours": 0,
+   "score": 34.0
+  },
+  {
+   "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "sources": [
+    "RBI Press Releases"
+   ],
+   "source_count": 1,
+   "official": true,
+   "official_only": true,
+   "category": "Banking & Regulation",
+   "priority": 1,
+   "age_hours": 0,
+   "score": 32.0
   },
   {
    "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
@@ -533,10 +576,10 @@
    "score": 31.0
   },
   {
-   "title": "RBI Bulletin – December 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
    "sources": [
-    "RBI Press Releases"
+    "RBI Notifications"
    ],
    "source_count": 1,
    "official": true,
@@ -559,48 +602,6 @@
    "priority": 1,
    "age_hours": 0,
    "score": 26.0
-  },
-  {
-   "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
-   "sources": [
-    "SEBI"
-   ],
-   "source_count": 1,
-   "official": true,
-   "official_only": true,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 0,
-   "score": 26.0
-  },
-  {
-   "title": "Overseas Direct Investment for October 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258",
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "source_count": 1,
-   "official": true,
-   "official_only": true,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 0,
-   "score": 23.0
-  },
-  {
-   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-   "sources": [
-    "RBI Press Releases"
-   ],
-   "source_count": 1,
-   "official": true,
-   "official_only": true,
-   "category": "Banking & Regulation",
-   "priority": 1,
-   "age_hours": 0,
-   "score": 23.0
   }
  ],
  "feed_status": [
@@ -631,13 +632,13 @@
   },
   {
    "name": "Moneycontrol Business",
-   "ok": true,
-   "note": "15 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "Moneycontrol Mutual Funds",
-   "ok": true,
-   "note": "1 items"
+   "ok": false,
+   "note": "no entries (blocked or wrong link)"
   },
   {
    "name": "Livemint Money",
@@ -697,7 +698,7 @@
   {
    "name": "Google News: NPS PPF India",
    "ok": true,
-   "note": "5 items"
+   "note": "8 items"
   },
   {
    "name": "r/IndiaInvestments",
